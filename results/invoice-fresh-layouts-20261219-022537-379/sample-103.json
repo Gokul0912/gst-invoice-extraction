@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_00103",
+  "layout": "thermal",
+  "level": "scan",
+  "label": "{\"invoice_number\": \"202526/01675\", \"invoice_date\": \"2025-11-27\", \"supplier\": {\"name\": \"Lakshmi Enterprises\", \"gstin\": \"33DUOFV0367M4ZE\", \"address\": \"146, Market Yard, Chennai - 620048\", \"state\": null, \"state_code\": null}, \"buyer\": {\"name\": \"Sahyadri Distributors LLP\", \"gstin\": \"33ABHCA1090M1ZN\", \"address\": null, \"state\": null, \"state_code\": null}, \"place_of_supply\": \"Tamil Nadu (33)\", \"supply_type\": \"intra_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Office Table\", \"hsn_sac\": \"9403\", \"quantity\": 2.0, \"unit\": \"PCS\", \"rate\": 9862.0, \"taxable_value\": 19724.0, \"gst_rate\": 18.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": null, \"total\": null}, {\"description\": \"Basmati Rice 25kg Bag\", \"hsn_sac\": \"1006\", \"quantity\": 1.0, \"unit\": \"BAG\", \"rate\": 1551.0, \"taxable_value\": 1551.0, \"gst_rate\": 5.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": null, \"total\": null}], \"totals\": {\"taxable_value\": 21275.0, \"cgst\": 1813.93, \"sgst\": 1813.93, \"igst\": 0.0, \"round_off\": 0.14, \"grand_total\": 24903.0}}"
+}

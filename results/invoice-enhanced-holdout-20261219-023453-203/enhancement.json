@@ -1,0 +1,32 @@
+[
+  {
+    "sample": "sample-1206",
+    "rotation_degrees": 1.5,
+    "image": "sample-1206.enhanced.png"
+  },
+  {
+    "sample": "sample-1215",
+    "rotation_degrees": -1.0,
+    "image": "sample-1215.enhanced.png"
+  },
+  {
+    "sample": "sample-1217",
+    "rotation_degrees": -4.0,
+    "image": "sample-1217.enhanced.png"
+  },
+  {
+    "sample": "sample-1219",
+    "rotation_degrees": 0.0,
+    "image": "sample-1219.enhanced.png"
+  },
+  {
+    "sample": "sample-1236",
+    "rotation_degrees": -3.0,
+    "image": "sample-1236.enhanced.png"
+  },
+  {
+    "sample": "sample-1237",
+    "rotation_degrees": 2.5,
+    "image": "sample-1237.enhanced.png"
+  }
+]

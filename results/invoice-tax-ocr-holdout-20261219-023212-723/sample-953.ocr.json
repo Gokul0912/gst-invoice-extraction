@@ -1,0 +1,523 @@
+﻿{
+    "engine":  "Windows OCR",
+    "language":  "en-US",
+    "lines":  [
+                  {
+                      "text":  "VINAYAKA TRADERS LLP",
+                      "words":  [
+                                    {
+                                        "text":  "VINAYAKA",
+                                        "x":  173,
+                                        "y":  127,
+                                        "width":  126,
+                                        "height":  20
+                                    },
+                                    {
+                                        "text":  "TRADERS",
+                                        "x":  307,
+                                        "y":  126,
+                                        "width":  119,
+                                        "height":  19
+                                    },
+                                    {
+                                        "text":  "LLP",
+                                        "x":  434,
+                                        "y":  125,
+                                        "width":  46,
+                                        "height":  19
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "22_ MG •",
+                      "words":  [
+                                    {
+                                        "text":  "22_",
+                                        "x":  170,
+                                        "y":  160,
+                                        "width":  20,
+                                        "height":  13
+                                    },
+                                    {
+                                        "text":  "MG",
+                                        "x":  196,
+                                        "y":  160,
+                                        "width":  24,
+                                        "height":  12
+                                    },
+                                    {
+                                        "text":  "•",
+                                        "x":  330,
+                                        "y":  165,
+                                        "width":  4,
+                                        "height":  3
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "9a*. K.vn•tax•. 29",
+                      "words":  [
+                                    {
+                                        "text":  "9a*.",
+                                        "x":  168,
+                                        "y":  198,
+                                        "width":  39,
+                                        "height":  13
+                                    },
+                                    {
+                                        "text":  "K.vn•tax•.",
+                                        "x":  212,
+                                        "y":  198,
+                                        "width":  74,
+                                        "height":  12
+                                    },
+                                    {
+                                        "text":  "29",
+                                        "x":  336,
+                                        "y":  196,
+                                        "width":  17,
+                                        "height":  13
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "370 MG Road. Mysuru • seeoea",
+                      "words":  [
+                                    {
+                                        "text":  "370",
+                                        "x":  162,
+                                        "y":  284,
+                                        "width":  30,
+                                        "height":  13
+                                    },
+                                    {
+                                        "text":  "MG",
+                                        "x":  197,
+                                        "y":  284,
+                                        "width":  24,
+                                        "height":  12
+                                    },
+                                    {
+                                        "text":  "Road.",
+                                        "x":  226,
+                                        "y":  284,
+                                        "width":  39,
+                                        "height":  12
+                                    },
+                                    {
+                                        "text":  "Mysuru",
+                                        "x":  271,
+                                        "y":  284,
+                                        "width":  51,
+                                        "height":  14
+                                    },
+                                    {
+                                        "text":  "•",
+                                        "x":  326,
+                                        "y":  289,
+                                        "width":  5,
+                                        "height":  3
+                                    },
+                                    {
+                                        "text":  "seeoea",
+                                        "x":  336,
+                                        "y":  283,
+                                        "width":  52,
+                                        "height":  13
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "GSTN. 29KPVPta77SW4Z\u0027",
+                      "words":  [
+                                    {
+                                        "text":  "GSTN.",
+                                        "x":  161,
+                                        "y":  304,
+                                        "width":  49,
+                                        "height":  13
+                                    },
+                                    {
+                                        "text":  "29KPVPta77SW4Z\u0027",
+                                        "x":  216,
+                                        "y":  304,
+                                        "width":  140,
+                                        "height":  13
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "K•mataka Code. 29",
+                      "words":  [
+                                    {
+                                        "text":  "K•mataka",
+                                        "x":  204,
+                                        "y":  325,
+                                        "width":  74,
+                                        "height":  13
+                                    },
+                                    {
+                                        "text":  "Code.",
+                                        "x":  283,
+                                        "y":  324,
+                                        "width":  41,
+                                        "height":  14
+                                    },
+                                    {
+                                        "text":  "29",
+                                        "x":  329,
+                                        "y":  324,
+                                        "width":  18,
+                                        "height":  14
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "HW•SAC",
+                      "words":  [
+                                    {
+                                        "text":  "HW•SAC",
+                                        "x":  383,
+                                        "y":  366,
+                                        "width":  59,
+                                        "height":  11
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "in tw•tv• Ttwsand Tn Olly",
+                      "words":  [
+                                    {
+                                        "text":  "in",
+                                        "x":  204,
+                                        "y":  560,
+                                        "width":  12,
+                                        "height":  12
+                                    },
+                                    {
+                                        "text":  "tw•tv•",
+                                        "x":  330,
+                                        "y":  559,
+                                        "width":  50,
+                                        "height":  14
+                                    },
+                                    {
+                                        "text":  "Ttwsand",
+                                        "x":  384,
+                                        "y":  560,
+                                        "width":  71,
+                                        "height":  14
+                                    },
+                                    {
+                                        "text":  "Tn",
+                                        "x":  460,
+                                        "y":  560,
+                                        "width":  30,
+                                        "height":  14
+                                    },
+                                    {
+                                        "text":  "Olly",
+                                        "x":  597,
+                                        "y":  562,
+                                        "width":  33,
+                                        "height":  16
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "We",
+                      "words":  [
+                                    {
+                                        "text":  "We",
+                                        "x":  179,
+                                        "y":  1257,
+                                        "width":  21,
+                                        "height":  12
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "D.te:",
+                      "words":  [
+                                    {
+                                        "text":  "D.te:",
+                                        "x":  725,
+                                        "y":  262,
+                                        "width":  39,
+                                        "height":  13
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "TAX INVOICE",
+                      "words":  [
+                                    {
+                                        "text":  "TAX",
+                                        "x":  811,
+                                        "y":  121,
+                                        "width":  51,
+                                        "height":  19
+                                    },
+                                    {
+                                        "text":  "INVOICE",
+                                        "x":  870,
+                                        "y":  120,
+                                        "width":  104,
+                                        "height":  20
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "sr.3848",
+                      "words":  [
+                                    {
+                                        "text":  "sr.3848",
+                                        "x":  803,
+                                        "y":  239,
+                                        "width":  62,
+                                        "height":  13
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "13 2026",
+                      "words":  [
+                                    {
+                                        "text":  "13",
+                                        "x":  804,
+                                        "y":  261,
+                                        "width":  17,
+                                        "height":  13
+                                    },
+                                    {
+                                        "text":  "2026",
+                                        "x":  858,
+                                        "y":  261,
+                                        "width":  36,
+                                        "height":  13
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "ot Supply: Karnataka (29)",
+                      "words":  [
+                                    {
+                                        "text":  "ot",
+                                        "x":  710,
+                                        "y":  284,
+                                        "width":  16,
+                                        "height":  13
+                                    },
+                                    {
+                                        "text":  "Supply:",
+                                        "x":  730,
+                                        "y":  284,
+                                        "width":  58,
+                                        "height":  16
+                                    },
+                                    {
+                                        "text":  "Karnataka",
+                                        "x":  802,
+                                        "y":  284,
+                                        "width":  74,
+                                        "height":  13
+                                    },
+                                    {
+                                        "text":  "(29)",
+                                        "x":  881,
+                                        "y":  284,
+                                        "width":  28,
+                                        "height":  14
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "Chane:",
+                      "words":  [
+                                    {
+                                        "text":  "Chane:",
+                                        "x":  730,
+                                        "y":  307,
+                                        "width":  60,
+                                        "height":  16
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "Value",
+                      "words":  [
+                                    {
+                                        "text":  "Value",
+                                        "x":  752,
+                                        "y":  432,
+                                        "width":  42,
+                                        "height":  14
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "Round",
+                      "words":  [
+                                    {
+                                        "text":  "Round",
+                                        "x":  688,
+                                        "y":  505,
+                                        "width":  47,
+                                        "height":  13
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "mod Total",
+                      "words":  [
+                                    {
+                                        "text":  "mod",
+                                        "x":  686,
+                                        "y":  530,
+                                        "width":  48,
+                                        "height":  14
+                                    },
+                                    {
+                                        "text":  "Total",
+                                        "x":  737,
+                                        "y":  530,
+                                        "width":  40,
+                                        "height":  14
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "Rr tt.eaoo",
+                      "words":  [
+                                    {
+                                        "text":  "Rr",
+                                        "x":  862,
+                                        "y":  432,
+                                        "width":  23,
+                                        "height":  13
+                                    },
+                                    {
+                                        "text":  "tt.eaoo",
+                                        "x":  892,
+                                        "y":  432,
+                                        "width":  72,
+                                        "height":  14
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "Rs. 290 70",
+                      "words":  [
+                                    {
+                                        "text":  "Rs.",
+                                        "x":  884,
+                                        "y":  456,
+                                        "width":  23,
+                                        "height":  14
+                                    },
+                                    {
+                                        "text":  "290",
+                                        "x":  913,
+                                        "y":  457,
+                                        "width":  28,
+                                        "height":  13
+                                    },
+                                    {
+                                        "text":  "70",
+                                        "x":  946,
+                                        "y":  457,
+                                        "width":  18,
+                                        "height":  13
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "Rs. 29070",
+                      "words":  [
+                                    {
+                                        "text":  "Rs.",
+                                        "x":  884,
+                                        "y":  481,
+                                        "width":  22,
+                                        "height":  14
+                                    },
+                                    {
+                                        "text":  "29070",
+                                        "x":  912,
+                                        "y":  481,
+                                        "width":  52,
+                                        "height":  14
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  ".0,40",
+                      "words":  [
+                                    {
+                                        "text":  ".0,40",
+                                        "x":  925,
+                                        "y":  506,
+                                        "width":  38,
+                                        "height":  14
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "Rs. 12.20900",
+                      "words":  [
+                                    {
+                                        "text":  "Rs.",
+                                        "x":  859,
+                                        "y":  530,
+                                        "width":  25,
+                                        "height":  14
+                                    },
+                                    {
+                                        "text":  "12.20900",
+                                        "x":  889,
+                                        "y":  531,
+                                        "width":  74,
+                                        "height":  15
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "For Vinayaka LLP",
+                      "words":  [
+                                    {
+                                        "text":  "For",
+                                        "x":  748,
+                                        "y":  1277,
+                                        "width":  28,
+                                        "height":  15
+                                    },
+                                    {
+                                        "text":  "Vinayaka",
+                                        "x":  780,
+                                        "y":  1278,
+                                        "width":  73,
+                                        "height":  18
+                                    },
+                                    {
+                                        "text":  "LLP",
+                                        "x":  926,
+                                        "y":  1283,
+                                        "width":  32,
+                                        "height":  15
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "%natory",
+                      "words":  [
+                                    {
+                                        "text":  "%natory",
+                                        "x":  883,
+                                        "y":  1366,
+                                        "width":  73,
+                                        "height":  20
+                                    }
+                                ]
+                  }
+              ]
+}

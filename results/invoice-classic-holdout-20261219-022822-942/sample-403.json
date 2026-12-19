@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_00403",
+  "layout": "classic",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"202526/00130\", \"invoice_date\": \"2025-11-18\", \"supplier\": {\"name\": \"Om Enterprises Pvt Ltd\", \"gstin\": \"36KALCU8754M1Z4\", \"address\": \"367, Nehru Street, Hyderabad - 500064\", \"state\": \"Telangana\", \"state_code\": \"36\"}, \"buyer\": {\"name\": \"Krishna Industries Pvt Ltd\", \"gstin\": \"36MKECA0745T1ZB\", \"address\": \"312, Station Road, Warangal - 508044\", \"state\": \"Telangana\", \"state_code\": \"36\"}, \"place_of_supply\": \"Telangana (36)\", \"supply_type\": \"intra_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Plastic Chair\", \"hsn_sac\": \"9401\", \"quantity\": 50.0, \"unit\": \"PCS\", \"rate\": 791.0, \"taxable_value\": 39550.0, \"gst_rate\": 18.0, \"cgst_amount\": 3559.5, \"sgst_amount\": 3559.5, \"igst_amount\": null, \"total\": null}, {\"description\": \"Annual Maintenance Contract\", \"hsn_sac\": \"998713\", \"quantity\": 2.0, \"unit\": \"NOS\", \"rate\": 16498.0, \"taxable_value\": 32996.0, \"gst_rate\": 18.0, \"cgst_amount\": 2969.64, \"sgst_amount\": 2969.64, \"igst_amount\": null, \"total\": null}], \"totals\": {\"taxable_value\": 72546.0, \"cgst\": 6529.14, \"sgst\": 6529.14, \"igst\": 0.0, \"round_off\": -0.28, \"grand_total\": 85604.0}}"
+}

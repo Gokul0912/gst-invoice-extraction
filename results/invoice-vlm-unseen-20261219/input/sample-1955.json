@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_01955",
+  "layout": "classic",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"202526/01009\", \"invoice_date\": \"2025-12-15\", \"supplier\": {\"name\": \"Om Solutions\", \"gstin\": \"36AXTPG8413Y4Z3\", \"address\": \"345, Gandhi Nagar, Hyderabad - 508012\", \"state\": \"Telangana\", \"state_code\": \"36\"}, \"buyer\": {\"name\": \"Sai Marketing\", \"gstin\": \"09IJQFF0568Q1ZS\", \"address\": \"345, Gandhi Nagar, Noida - 209031\", \"state\": \"Uttar Pradesh\", \"state_code\": \"09\"}, \"place_of_supply\": \"Uttar Pradesh (09)\", \"supply_type\": \"inter_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Consulting Services\", \"hsn_sac\": \"998311\", \"quantity\": 50.0, \"unit\": \"HRS\", \"rate\": 2532.0, \"taxable_value\": 126600.0, \"gst_rate\": 18.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": 22788.0, \"total\": null}], \"totals\": {\"taxable_value\": 126600.0, \"cgst\": 0.0, \"sgst\": 0.0, \"igst\": 22788.0, \"round_off\": 0.0, \"grand_total\": 149388.0}}"
+}

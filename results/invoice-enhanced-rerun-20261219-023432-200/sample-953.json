@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_00953",
+  "layout": "classic",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"ST-3848\", \"invoice_date\": \"2026-03-13\", \"supplier\": {\"name\": \"Vinayaka Traders LLP\", \"gstin\": \"29NLACY1817F2ZC\", \"address\": \"22, MG Road, Hubballi - 568075\", \"state\": \"Karnataka\", \"state_code\": \"29\"}, \"buyer\": {\"name\": \"Balaji Corporation\", \"gstin\": \"29KPVPN8775W4ZI\", \"address\": \"376, MG Road, Mysuru - 586063\", \"state\": \"Karnataka\", \"state_code\": \"29\"}, \"place_of_supply\": \"Karnataka (29)\", \"supply_type\": \"intra_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Basmati Rice 25kg Bag\", \"hsn_sac\": \"1006\", \"quantity\": 6.0, \"unit\": \"BAG\", \"rate\": 1938.0, \"taxable_value\": 11628.0, \"gst_rate\": 5.0, \"cgst_amount\": 290.7, \"sgst_amount\": 290.7, \"igst_amount\": null, \"total\": null}], \"totals\": {\"taxable_value\": 11628.0, \"cgst\": 290.7, \"sgst\": 290.7, \"igst\": 0.0, \"round_off\": -0.4, \"grand_total\": 12209.0}}"
+}

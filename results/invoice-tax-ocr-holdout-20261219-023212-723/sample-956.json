@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_00956",
+  "layout": "classic",
+  "level": "clean",
+  "label": "{\"invoice_number\": \"INV/25-26/0076\", \"invoice_date\": \"2025-12-21\", \"supplier\": {\"name\": \"Sri Stores\", \"gstin\": \"33KPEFM7620D2ZJ\", \"address\": \"244, Main Bazaar, Coimbatore - 633098\", \"state\": \"Tamil Nadu\", \"state_code\": \"33\"}, \"buyer\": {\"name\": \"Sahyadri Suppliers\", \"gstin\": \"33FFSCG5240N4ZO\", \"address\": \"9, Ring Road, Coimbatore - 621001\", \"state\": \"Tamil Nadu\", \"state_code\": \"33\"}, \"place_of_supply\": \"Tamil Nadu (33)\", \"supply_type\": \"intra_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Basmati Rice 25kg Bag\", \"hsn_sac\": \"1006\", \"quantity\": 6.0, \"unit\": \"BAG\", \"rate\": 2595.0, \"taxable_value\": 15570.0, \"gst_rate\": 5.0, \"cgst_amount\": 389.25, \"sgst_amount\": 389.25, \"igst_amount\": null, \"total\": null}, {\"description\": \"Masala Tea 1kg\", \"hsn_sac\": \"0902\", \"quantity\": 4.0, \"unit\": \"PKT\", \"rate\": 572.0, \"taxable_value\": 2288.0, \"gst_rate\": 5.0, \"cgst_amount\": 57.2, \"sgst_amount\": 57.2, \"igst_amount\": null, \"total\": null}], \"totals\": {\"taxable_value\": 17858.0, \"cgst\": 446.45, \"sgst\": 446.45, \"igst\": 0.0, \"round_off\": 0.1, \"grand_total\": 18751.0}}"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_01758",
+  "layout": "classic",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"4830\", \"invoice_date\": \"2026-08-28\", \"supplier\": {\"name\": \"Navkar & Sons\", \"gstin\": \"19WJLPA6564M1Z2\", \"address\": \"211, Main Bazaar, Howrah - 714006\", \"state\": \"West Bengal\", \"state_code\": \"19\"}, \"buyer\": {\"name\": \"Ganesh Industries Pvt Ltd\", \"gstin\": \"08WFMCB1311J1ZY\", \"address\": \"287, Market Yard, Jaipur - 322020\", \"state\": \"Rajasthan\", \"state_code\": \"08\"}, \"place_of_supply\": \"Rajasthan (08)\", \"supply_type\": \"inter_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Office Table\", \"hsn_sac\": \"9403\", \"quantity\": 5.0, \"unit\": \"PCS\", \"rate\": 5521.61, \"taxable_value\": 27608.05, \"gst_rate\": 18.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": 4969.45, \"total\": null}, {\"description\": \"Refined Sunflower Oil 15L\", \"hsn_sac\": \"1512\", \"quantity\": 6.0, \"unit\": \"TIN\", \"rate\": 1935.0, \"taxable_value\": 11610.0, \"gst_rate\": 5.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": 580.5, \"total\": null}], \"totals\": {\"taxable_value\": 39218.05, \"cgst\": 0.0, \"sgst\": 0.0, \"igst\": 5549.95, \"round_off\": 0.0, \"grand_total\": 44768.0}}"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_01971",
+  "layout": "classic",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"INV/25-26/1348\", \"invoice_date\": \"2025-06-22\", \"supplier\": {\"name\": \"Sai Distributors\", \"gstin\": \"33ZUKFS5594Z9ZP\", \"address\": \"438, Industrial Area Phase 2, Chennai - 627041\", \"state\": \"Tamil Nadu\", \"state_code\": \"33\"}, \"buyer\": {\"name\": \"Om Distributors\", \"gstin\": \"29OANCO2721P1ZE\", \"address\": \"246, APMC Yard, Mangaluru - 579062\", \"state\": \"Karnataka\", \"state_code\": \"29\"}, \"place_of_supply\": \"Karnataka (29)\", \"supply_type\": \"inter_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Cement OPC 53 Grade 50kg\", \"hsn_sac\": \"2523\", \"quantity\": 10.0, \"unit\": \"BAG\", \"rate\": 368.0, \"taxable_value\": 3680.0, \"gst_rate\": 28.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": 1030.4, \"total\": null}], \"totals\": {\"taxable_value\": 3680.0, \"cgst\": 0.0, \"sgst\": 0.0, \"igst\": 1030.4, \"round_off\": -0.4, \"grand_total\": 4710.0}}"
+}

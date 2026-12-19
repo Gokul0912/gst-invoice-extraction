@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_00958",
+  "layout": "classic",
+  "level": "scan",
+  "label": "{\"invoice_number\": \"4321\", \"invoice_date\": \"2026-06-30\", \"supplier\": {\"name\": \"Sai Suppliers\", \"gstin\": \"27XPMCX4173B1ZP\", \"address\": \"40, MG Road, Pune - 422061\", \"state\": \"Maharashtra\", \"state_code\": \"27\"}, \"buyer\": {\"name\": \"Ganesh Corporation Pvt Ltd\", \"gstin\": \"27VSWCL6460J4Z1\", \"address\": \"159, APMC Yard, Nagpur - 433027\", \"state\": \"Maharashtra\", \"state_code\": \"27\"}, \"place_of_supply\": \"Maharashtra (27)\", \"supply_type\": \"intra_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Toor Dal\", \"hsn_sac\": \"0713\", \"quantity\": 50.0, \"unit\": \"KG\", \"rate\": 150.0, \"taxable_value\": 7500.0, \"gst_rate\": 0.0, \"cgst_amount\": 0.0, \"sgst_amount\": 0.0, \"igst_amount\": null, \"total\": null}, {\"description\": \"Refined Sunflower Oil 15L\", \"hsn_sac\": \"1512\", \"quantity\": 20.0, \"unit\": \"TIN\", \"rate\": 1804.0, \"taxable_value\": 36080.0, \"gst_rate\": 5.0, \"cgst_amount\": 902.0, \"sgst_amount\": 902.0, \"igst_amount\": null, \"total\": null}], \"totals\": {\"taxable_value\": 43580.0, \"cgst\": 902.0, \"sgst\": 902.0, \"igst\": 0.0, \"round_off\": 0.0, \"grand_total\": 45384.0}}"
+}

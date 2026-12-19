@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_01236",
+  "layout": "classic",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"202526/04681\", \"invoice_date\": \"2025-07-07\", \"supplier\": {\"name\": \"Om Stores\", \"gstin\": \"33RGSFC4202M1ZL\", \"address\": \"57, Industrial Area Phase 2, Chennai - 635083\", \"state\": \"Tamil Nadu\", \"state_code\": \"33\"}, \"buyer\": {\"name\": \"Ganesh Distributors LLP\", \"gstin\": \"33JMWCX3483P1ZA\", \"address\": \"211, Main Bazaar, Chennai - 642027\", \"state\": \"Tamil Nadu\", \"state_code\": \"33\"}, \"place_of_supply\": \"Tamil Nadu (33)\", \"supply_type\": \"intra_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Toor Dal\", \"hsn_sac\": \"0713\", \"quantity\": 6.0, \"unit\": \"KG\", \"rate\": 148.0, \"taxable_value\": 888.0, \"gst_rate\": 0.0, \"cgst_amount\": 0.0, \"sgst_amount\": 0.0, \"igst_amount\": null, \"total\": null}, {\"description\": \"PVC Pipe 4 inch 6m\", \"hsn_sac\": \"3917\", \"quantity\": 5.0, \"unit\": \"PCS\", \"rate\": 755.0, \"taxable_value\": 3775.0, \"gst_rate\": 18.0, \"cgst_amount\": 339.75, \"sgst_amount\": 339.75, \"igst_amount\": null, \"total\": null}], \"totals\": {\"taxable_value\": 4663.0, \"cgst\": 339.75, \"sgst\": 339.75, \"igst\": 0.0, \"round_off\": -0.5, \"grand_total\": 5342.0}}"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_01970",
+  "layout": "minimal",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"202526/01127\", \"invoice_date\": \"2025-08-17\", \"supplier\": {\"name\": \"Krishna Agencies Private Limited\", \"gstin\": \"24YCICK7575Q9ZN\", \"address\": \"320, Nehru Street, Surat - 389073\", \"state\": \"Gujarat\", \"state_code\": \"24\"}, \"buyer\": {\"name\": \"Navkar Marketing\", \"gstin\": \"24ARHCZ6332F1ZC\", \"address\": \"327, Main Bazaar, Vadodara - 391051\", \"state\": \"Gujarat\", \"state_code\": \"24\"}, \"place_of_supply\": \"Gujarat (24)\", \"supply_type\": \"intra_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Refined Sunflower Oil 15L\", \"hsn_sac\": \"1512\", \"quantity\": 2.0, \"unit\": \"TIN\", \"rate\": 2109.17, \"taxable_value\": 4218.34, \"gst_rate\": 5.0, \"cgst_amount\": 105.46, \"sgst_amount\": 105.46, \"igst_amount\": null, \"total\": null}, {\"description\": \"Housekeeping Services\", \"hsn_sac\": \"998533\", \"quantity\": 3.0, \"unit\": \"MONTH\", \"rate\": 41079.0, \"taxable_value\": 123237.0, \"gst_rate\": 18.0, \"cgst_amount\": 11091.33, \"sgst_amount\": 11091.33, \"igst_amount\": null, \"total\": null}], \"totals\": {\"taxable_value\": 127455.34, \"cgst\": 11196.79, \"sgst\": 11196.79, \"igst\": 0.0, \"round_off\": 0.08, \"grand_total\": 149849.0}}"
+}

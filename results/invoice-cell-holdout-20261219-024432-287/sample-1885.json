@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_01885",
+  "layout": "classic",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"TI-3344\", \"invoice_date\": \"2026-08-06\", \"supplier\": {\"name\": \"Navkar Suppliers\", \"gstin\": \"36DALPR1025G1ZQ\", \"address\": \"117, Gandhi Nagar, Warangal - 501016\", \"state\": \"Telangana\", \"state_code\": \"36\"}, \"buyer\": {\"name\": \"Navkar Agencies Pvt Ltd\", \"gstin\": \"19BKVCX7058Q3Z6\", \"address\": \"178, Ring Road, Howrah - 723042\", \"state\": \"West Bengal\", \"state_code\": \"19\"}, \"place_of_supply\": \"West Bengal (19)\", \"supply_type\": \"inter_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Copper Wire 1.5 sq mm 90m\", \"hsn_sac\": \"8544\", \"quantity\": 1.0, \"unit\": \"COIL\", \"rate\": 2086.0, \"taxable_value\": 2086.0, \"gst_rate\": 18.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": 375.48, \"total\": null}], \"totals\": {\"taxable_value\": 2086.0, \"cgst\": 0.0, \"sgst\": 0.0, \"igst\": 375.48, \"round_off\": -0.48, \"grand_total\": 2461.0}}"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_01913",
+  "layout": "classic",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"GST-3640\", \"invoice_date\": \"2025-05-21\", \"supplier\": {\"name\": \"Annapurna Agencies Private Limited\", \"gstin\": \"19VBKCJ0512Q3ZH\", \"address\": \"221, MG Road, Kolkata - 733049\", \"state\": \"West Bengal\", \"state_code\": \"19\"}, \"buyer\": {\"name\": \"Vinayaka Traders\", \"gstin\": \"08ZTPFK8307Y1Z8\", \"address\": \"438, Gandhi Nagar, Udaipur - 322013\", \"state\": \"Rajasthan\", \"state_code\": \"08\"}, \"place_of_supply\": \"Rajasthan (08)\", \"supply_type\": \"inter_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Housekeeping Services\", \"hsn_sac\": \"998533\", \"quantity\": 1.0, \"unit\": \"MONTH\", \"rate\": 42671.0, \"taxable_value\": 42671.0, \"gst_rate\": 18.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": 7680.78, \"total\": null}, {\"description\": \"Hand Sanitizer 500ml\", \"hsn_sac\": \"3808\", \"quantity\": 12.0, \"unit\": \"BTL\", \"rate\": 227.0, \"taxable_value\": 2724.0, \"gst_rate\": 18.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": 490.32, \"total\": null}], \"totals\": {\"taxable_value\": 45395.0, \"cgst\": 0.0, \"sgst\": 0.0, \"igst\": 8171.1, \"round_off\": -0.1, \"grand_total\": 53566.0}}"
+}

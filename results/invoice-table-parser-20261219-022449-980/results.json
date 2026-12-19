@@ -1,0 +1,185 @@
+[
+  {
+    "sample": "sample-1",
+    "level": "photo",
+    "columns": [
+      "hsn",
+      "quantity",
+      "cgst"
+    ],
+    "issues": [
+      "undetected column: sgst"
+    ],
+    "items": [
+      {
+        "y": 366.0,
+        "hsn_sac": "",
+        "raw_amounts": {
+          "cgst": "93000052.3273002730"
+        },
+        "amounts_paise": {},
+        "tax_paise": null,
+        "issues": [
+          "unreadable or missing HSN/SAC: (empty)",
+          "unreadable or missing cgst",
+          "tax withheld: required amounts or headers missing"
+        ]
+      },
+      {
+        "y": 394.0,
+        "hsn_sac": "4802",
+        "raw_amounts": {
+          "cgst": "26.9\u00d8OO2.421m2\u00df2too"
+        },
+        "amounts_paise": {},
+        "tax_paise": null,
+        "issues": [
+          "unreadable or missing cgst",
+          "tax withheld: required amounts or headers missing"
+        ]
+      }
+    ],
+    "expected": [
+      [
+        "6205",
+        465500
+      ],
+      [
+        "4802",
+        484200
+      ]
+    ],
+    "exact": false
+  },
+  {
+    "sample": "sample-2",
+    "level": "photo",
+    "columns": [
+      "hsn"
+    ],
+    "issues": [
+      "undetected column: cgst",
+      "undetected column: sgst"
+    ],
+    "items": [
+      {
+        "y": 395.5,
+        "hsn_sac": "eas",
+        "raw_amounts": {},
+        "amounts_paise": {},
+        "tax_paise": null,
+        "issues": [
+          "unreadable or missing HSN/SAC: eas",
+          "tax withheld: required amounts or headers missing"
+        ]
+      },
+      {
+        "y": 419.0,
+        "hsn_sac": "9608",
+        "raw_amounts": {},
+        "amounts_paise": {},
+        "tax_paise": null,
+        "issues": [
+          "tax withheld: required amounts or headers missing"
+        ]
+      }
+    ],
+    "expected": [
+      [
+        "8415",
+        742358
+      ],
+      [
+        "9608",
+        606600
+      ]
+    ],
+    "exact": false
+  },
+  {
+    "sample": "sample-3",
+    "level": "scan",
+    "columns": [
+      "description",
+      "hsn",
+      "quantity",
+      "unit_price",
+      "net",
+      "gst_rate",
+      "cgst",
+      "sgst"
+    ],
+    "issues": [],
+    "items": [
+      {
+        "y": 434.5,
+        "hsn_sac": "6403",
+        "raw_amounts": {
+          "unit_price": "2,889.83",
+          "net": "14,449.15",
+          "cgst": "1,300.42",
+          "sgst": "1,300.42"
+        },
+        "amounts_paise": {
+          "unit_price": 288983,
+          "net": 1444915,
+          "cgst": 130042,
+          "sgst": 130042
+        },
+        "tax_paise": 260084,
+        "issues": []
+      },
+      {
+        "y": 469.5,
+        "hsn_sac": "8414",
+        "raw_amounts": {
+          "unit_price": "2,311.95",
+          "net": "46,239.00",
+          "cgst": "4,161.51",
+          "sgst": "4,161.51"
+        },
+        "amounts_paise": {
+          "unit_price": 231195,
+          "net": 4623900,
+          "cgst": 416151,
+          "sgst": 416151
+        },
+        "tax_paise": 832302,
+        "issues": []
+      },
+      {
+        "y": 505.0,
+        "hsn_sac": "7214",
+        "raw_amounts": {
+          "unit_price": "71.61",
+          "net": "214.83",
+          "cgst": "19.33",
+          "sgst": "19.33"
+        },
+        "amounts_paise": {
+          "unit_price": 7161,
+          "net": 21483,
+          "cgst": 1933,
+          "sgst": 1933
+        },
+        "tax_paise": 3866,
+        "issues": []
+      }
+    ],
+    "expected": [
+      [
+        "6403",
+        260084
+      ],
+      [
+        "8414",
+        832302
+      ],
+      [
+        "7214",
+        3866
+      ]
+    ],
+    "exact": true
+  }
+]

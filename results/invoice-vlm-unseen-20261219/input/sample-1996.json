@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_01996",
+  "layout": "classic",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"1272\", \"invoice_date\": \"2026-08-29\", \"supplier\": {\"name\": \"Balaji Industries\", \"gstin\": \"24JEKCV9723F3ZK\", \"address\": \"320, Industrial Area Phase 2, Surat - 368048\", \"state\": \"Gujarat\", \"state_code\": \"24\"}, \"buyer\": {\"name\": \"Sri Solutions\", \"gstin\": null, \"address\": \"230, Gandhi Nagar, New Delhi - 110087\", \"state\": \"Delhi\", \"state_code\": \"07\"}, \"place_of_supply\": \"Delhi (07)\", \"supply_type\": \"inter_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Office Table\", \"hsn_sac\": \"9403\", \"quantity\": 25.0, \"unit\": \"PCS\", \"rate\": 8291.0, \"taxable_value\": 207275.0, \"gst_rate\": 18.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": 37309.5, \"total\": null}, {\"description\": \"Ceiling Fan 1200mm\", \"hsn_sac\": \"8414\", \"quantity\": 12.0, \"unit\": \"PCS\", \"rate\": 2034.89, \"taxable_value\": 24418.68, \"gst_rate\": 18.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": 4395.36, \"total\": null}], \"totals\": {\"taxable_value\": 231693.68, \"cgst\": 0.0, \"sgst\": 0.0, \"igst\": 41704.86, \"round_off\": 0.46, \"grand_total\": 273399.0}}"
+}

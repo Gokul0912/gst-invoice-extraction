@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_01926",
+  "layout": "classic",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"INV/26-27/2358\", \"invoice_date\": \"2026-09-22\", \"supplier\": {\"name\": \"Ganga Stores Private Limited\", \"gstin\": \"32IGZCX5615W1ZF\", \"address\": \"319, APMC Yard, Kochi - 690085\", \"state\": \"Kerala\", \"state_code\": \"32\"}, \"buyer\": {\"name\": \"Balaji Industries Pvt Ltd\", \"gstin\": \"32DJNCB9757E1ZT\", \"address\": \"198, APMC Yard, Thiruvananthapuram - 681077\", \"state\": \"Kerala\", \"state_code\": \"32\"}, \"place_of_supply\": \"Kerala (32)\", \"supply_type\": \"intra_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"PVC Pipe 4 inch 6m\", \"hsn_sac\": \"3917\", \"quantity\": 6.0, \"unit\": \"PCS\", \"rate\": 483.0, \"taxable_value\": 2898.0, \"gst_rate\": 18.0, \"cgst_amount\": 260.82, \"sgst_amount\": 260.82, \"igst_amount\": null, \"total\": null}, {\"description\": \"Office Table\", \"hsn_sac\": \"9403\", \"quantity\": 10.0, \"unit\": \"PCS\", \"rate\": 7254.0, \"taxable_value\": 72540.0, \"gst_rate\": 18.0, \"cgst_amount\": 6528.6, \"sgst_amount\": 6528.6, \"igst_amount\": null, \"total\": null}], \"totals\": {\"taxable_value\": 75438.0, \"cgst\": 6789.42, \"sgst\": 6789.42, \"igst\": 0.0, \"round_off\": 0.16, \"grand_total\": 89017.0}}"
+}

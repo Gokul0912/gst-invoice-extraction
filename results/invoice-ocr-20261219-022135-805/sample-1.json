@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_00001",
+  "layout": "handwritten",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"202526/00451\", \"invoice_date\": \"2025-11-27\", \"supplier\": {\"name\": \"Annapurna Suppliers\", \"gstin\": \"07HBCPV5917G9Z1\", \"address\": \"221, Station Road, New Delhi - 110082\", \"state\": \"Delhi\", \"state_code\": \"07\"}, \"buyer\": {\"name\": \"Shree Stores\", \"gstin\": null, \"address\": \"448, APMC Yard, New Delhi - 110057\", \"state\": \"Delhi\", \"state_code\": \"07\"}, \"place_of_supply\": \"Delhi (07)\", \"supply_type\": \"intra_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Cotton Shirt\", \"hsn_sac\": \"6205\", \"quantity\": 100.0, \"unit\": \"PCS\", \"rate\": 931.0, \"taxable_value\": 93100.0, \"gst_rate\": 5.0, \"cgst_amount\": 2327.5, \"sgst_amount\": 2327.5, \"igst_amount\": null, \"total\": null}, {\"description\": \"A4 Copier Paper 75 GSM\", \"hsn_sac\": \"4802\", \"quantity\": 100.0, \"unit\": \"REAM\", \"rate\": 269.0, \"taxable_value\": 26900.0, \"gst_rate\": 18.0, \"cgst_amount\": 2421.0, \"sgst_amount\": 2421.0, \"igst_amount\": null, \"total\": null}], \"totals\": {\"taxable_value\": 120000.0, \"cgst\": 4748.5, \"sgst\": 4748.5, \"igst\": 0.0, \"round_off\": 0.0, \"grand_total\": 129497.0}}"
+}

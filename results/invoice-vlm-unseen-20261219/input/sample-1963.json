@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_01963",
+  "layout": "thermal",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"202627/00288\", \"invoice_date\": \"2026-05-22\", \"supplier\": {\"name\": \"Krishna & Sons Pvt Ltd\", \"gstin\": \"24OKOCS2610S1ZW\", \"address\": \"68, MG Road, Surat - 374037\", \"state\": null, \"state_code\": null}, \"buyer\": {\"name\": \"Annapurna & Sons\", \"gstin\": \"24IHYPN7523G1ZO\", \"address\": null, \"state\": null, \"state_code\": null}, \"place_of_supply\": \"Gujarat (24)\", \"supply_type\": \"intra_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Ball Pen (Box of 50)\", \"hsn_sac\": \"9608\", \"quantity\": 100.0, \"unit\": \"BOX\", \"rate\": 307.0, \"taxable_value\": 30700.0, \"gst_rate\": 18.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": null, \"total\": null}], \"totals\": {\"taxable_value\": 30700.0, \"cgst\": 2763.0, \"sgst\": 2763.0, \"igst\": 0.0, \"round_off\": 0.0, \"grand_total\": 36226.0}}"
+}

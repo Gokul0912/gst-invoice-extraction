@@ -1,0 +1,68 @@
+{
+  "source": "https://huggingface.co/datasets/Divya52/indian-gst-invoices",
+  "license": "CC BY 4.0",
+  "author": "Divya52 / InvoiceLM",
+  "synthetic": true,
+  "samples": [
+    {
+      "sample": "sample-1.ocr.json",
+      "ocr_lines": 44,
+      "missing_literal_schema_headers": [
+        "GST",
+        "SKU"
+      ],
+      "schema_ready": false
+    },
+    {
+      "sample": "sample-2.ocr.json",
+      "ocr_lines": 45,
+      "missing_literal_schema_headers": [
+        "GST",
+        "SKU"
+      ],
+      "schema_ready": false
+    },
+    {
+      "sample": "sample-3.ocr.json",
+      "ocr_lines": 66,
+      "missing_literal_schema_headers": [
+        "GST",
+        "SKU"
+      ],
+      "schema_ready": false
+    }
+  ],
+  "manual_schema_mapping": {
+    "sample": "sample-3",
+    "unit": "paise",
+    "actual": [
+      [
+        "6403",
+        260084
+      ],
+      [
+        "8414",
+        832302
+      ],
+      [
+        "7214",
+        3866
+      ]
+    ],
+    "expected": [
+      [
+        "6403",
+        260084
+      ],
+      [
+        "8414",
+        832302
+      ],
+      [
+        "7214",
+        3866
+      ]
+    ],
+    "exact": true
+  }
+}

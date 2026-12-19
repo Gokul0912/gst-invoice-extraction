@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_01543",
+  "layout": "classic",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"TI-1117\", \"invoice_date\": \"2025-11-30\", \"supplier\": {\"name\": \"Vinayaka & Sons\", \"gstin\": \"29FCAPA6081X2ZP\", \"address\": \"153, APMC Yard, Hubballi - 561099\", \"state\": \"Karnataka\", \"state_code\": \"29\"}, \"buyer\": {\"name\": \"Kaveri Stores Private Limited\", \"gstin\": \"24XDZCH6495T1Z9\", \"address\": \"124, APMC Yard, Ahmedabad - 386074\", \"state\": \"Gujarat\", \"state_code\": \"24\"}, \"place_of_supply\": \"Gujarat (24)\", \"supply_type\": \"inter_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Office Table\", \"hsn_sac\": \"9403\", \"quantity\": 5.0, \"unit\": \"PCS\", \"rate\": 11442.0, \"taxable_value\": 57210.0, \"gst_rate\": 18.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": 10297.8, \"total\": null}], \"totals\": {\"taxable_value\": 57210.0, \"cgst\": 0.0, \"sgst\": 0.0, \"igst\": 10297.8, \"round_off\": 0.2, \"grand_total\": 67508.0}}"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_01922",
+  "layout": "classic",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"TI-1807\", \"invoice_date\": \"2025-12-11\", \"supplier\": {\"name\": \"Kaveri Traders\", \"gstin\": \"33VFHPG2931H1Z8\", \"address\": \"65, Main Bazaar, Madurai - 604047\", \"state\": \"Tamil Nadu\", \"state_code\": \"33\"}, \"buyer\": {\"name\": \"Lakshmi Solutions\", \"gstin\": \"33XXQFB6312K1ZG\", \"address\": \"53, Industrial Area Phase 2, Chennai - 614035\", \"state\": \"Tamil Nadu\", \"state_code\": \"33\"}, \"place_of_supply\": \"Tamil Nadu (33)\", \"supply_type\": \"intra_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Refined Sunflower Oil 15L\", \"hsn_sac\": \"1512\", \"quantity\": 100.0, \"unit\": \"TIN\", \"rate\": 2029.0, \"taxable_value\": 202900.0, \"gst_rate\": 5.0, \"cgst_amount\": 5072.5, \"sgst_amount\": 5072.5, \"igst_amount\": null, \"total\": null}], \"totals\": {\"taxable_value\": 202900.0, \"cgst\": 5072.5, \"sgst\": 5072.5, \"igst\": 0.0, \"round_off\": 0.0, \"grand_total\": 213045.0}}"
+}

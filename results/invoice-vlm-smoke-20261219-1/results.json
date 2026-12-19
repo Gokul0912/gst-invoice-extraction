@@ -1,0 +1,51 @@
+[
+  {
+    "sample": "sample-1879",
+    "level": "photo",
+    "image": "gst-invoice-extraction/results/invoice-cell-holdout-20261219-024432-287\\sample-1879.jpg",
+    "ocr_pass": "vlm",
+    "seconds": 5.3,
+    "raw_output": "{\"line_items\": [{\"hsn_sac\": \"1006\", \"taxable_value\": \"2320.58\", \"gst_rate\": \"5\", \"cgst\": \"116.03\", \"sgst\": null, \"igst\": null}, {\"hsn_sac\": \"9401\", \"taxable_value\": \"3980.00\", \"gst_rate\": \"18\", \"cgst\": null, \"sgst\": null, \"igst\": \"716.40\"}]}",
+    "items": [
+      {
+        "hsn_sac": "1006",
+        "tax_paise": null,
+        "raw": {
+          "hsn_sac": "1006",
+          "taxable_value": "2320.58",
+          "gst_rate": "5",
+          "cgst": "116.03",
+          "sgst": null,
+          "igst": null
+        },
+        "issues": [
+          "tax columns ambiguous"
+        ]
+      },
+      {
+        "hsn_sac": "9401",
+        "tax_paise": 71640,
+        "raw": {
+          "hsn_sac": "9401",
+          "taxable_value": "3980.00",
+          "gst_rate": "18",
+          "cgst": null,
+          "sgst": null,
+          "igst": "716.40"
+        },
+        "issues": []
+      }
+    ],
+    "expected": [
+      [
+        "1006",
+        11603
+      ],
+      [
+        "9401",
+        71640
+      ]
+    ],
+    "exact": false
+  }
+]

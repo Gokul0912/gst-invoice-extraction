@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_01991",
+  "layout": "handwritten",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"ST-4420\", \"invoice_date\": \"2025-10-29\", \"supplier\": {\"name\": \"Krishna Distributors\", \"gstin\": \"07JVBCD6158R2ZL\", \"address\": \"290, APMC Yard, New Delhi - 110036\", \"state\": \"Delhi\", \"state_code\": \"07\"}, \"buyer\": {\"name\": \"Annapurna Industries\", \"gstin\": \"08QBEFD4510T2ZK\", \"address\": \"248, Gandhi Nagar, Udaipur - 336026\", \"state\": \"Rajasthan\", \"state_code\": \"08\"}, \"place_of_supply\": \"Rajasthan (08)\", \"supply_type\": \"inter_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Hand Sanitizer 500ml\", \"hsn_sac\": \"3808\", \"quantity\": 3.0, \"unit\": \"BTL\", \"rate\": 221.0, \"taxable_value\": 663.0, \"gst_rate\": 18.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": 119.34, \"total\": null}, {\"description\": \"Office Table\", \"hsn_sac\": \"9403\", \"quantity\": 100.0, \"unit\": \"PCS\", \"rate\": 8543.0, \"taxable_value\": 854300.0, \"gst_rate\": 18.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": 153774.0, \"total\": null}], \"totals\": {\"taxable_value\": 854963.0, \"cgst\": 0.0, \"sgst\": 0.0, \"igst\": 153893.34, \"round_off\": -0.34, \"grand_total\": 1008856.0}}"
+}

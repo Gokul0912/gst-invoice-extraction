@@ -1,0 +1,1490 @@
+{
+  "summary": {
+    "source_run": "C:\\AI_Research\\gst-invoice-extraction/results/invoice-v2-20261219-020908-867\\results.json",
+    "cases": 24,
+    "by_case": {
+      "clean": {
+        "cases": 6,
+        "rule_exact": 6,
+        "repaired_rule_exact": 6,
+        "base_exact": 0,
+        "lora_exact": 0
+      },
+      "merged_rows": {
+        "cases": 6,
+        "rule_exact": 0,
+        "repaired_rule_exact": 6,
+        "base_exact": 0,
+        "lora_exact": 0
+      },
+      "missing_cell": {
+        "cases": 6,
+        "rule_exact": 0,
+        "repaired_rule_exact": 6,
+        "base_exact": 0,
+        "lora_exact": 0
+      },
+      "split_page": {
+        "cases": 6,
+        "rule_exact": 0,
+        "repaired_rule_exact": 6,
+        "base_exact": 0,
+        "lora_exact": 0
+      }
+    },
+    "rule_exact": 6,
+    "repaired_rule_exact": 24,
+    "base_exact": 0,
+    "lora_exact": 0
+  },
+  "rows": [
+    {
+      "case": "clean",
+      "expected": [
+        [
+          "P96119",
+          708
+        ],
+        [
+          "P99665",
+          205
+        ],
+        [
+          "P29330",
+          882
+        ]
+      ],
+      "rule": {
+        "values": [
+          [
+            "P96119",
+            708
+          ],
+          [
+            "P99665",
+            205
+          ],
+          [
+            "P29330",
+            882
+          ]
+        ],
+        "exact": true
+      },
+      "base": {
+        "id": "HELDOUT-000",
+        "raw": "```json\n[\n    {\n        \"SKU\": \"P96119\",\n        \"GST\": 1,\n        \"GST_RATE\": 1,\n        \"NET\": 96119\n    },\n    {\n        \"SKU\": \"P96119\",\n        \"GST\": 3,\n        \"GST_RATE\": 3,\n        \"NET\": 96119\n    },\n    {\n        \"SKU\": \"P96119\",\n        \"GST\": 1,\n        \"GST_RATE\": 1,\n        \"NET\": 961",
+        "exact": false
+      },
+      "lora": {
+        "id": "HELDOUT-000",
+        "raw": "[[\"P96119\",205],[\"P99665\",4900],[\"P29330\",882]]",
+        "exact": false
+      },
+      "repaired_rule": {
+        "values": [
+          [
+            "P96119",
+            708
+          ],
+          [
+            "P99665",
+            205
+          ],
+          [
+            "P29330",
+            882
+          ]
+        ],
+        "exact": true
+      }
+    },
+    {
+      "case": "clean",
+      "expected": [
+        [
+          "P26509",
+          185
+        ],
+        [
+          "P40326",
+          108
+        ],
+        [
+          "P80517",
+          90
+        ],
+        [
+          "P12072",
+          540
+        ],
+        [
+          "P91353",
+          348
+        ]
+      ],
+      "rule": {
+        "values": [
+          [
+            "P26509",
+            185
+          ],
+          [
+            "P40326",
+            108
+          ],
+          [
+            "P80517",
+            90
+          ],
+          [
+            "P12072",
+            540
+          ],
+          [
+            "P91353",
+            348
+          ]
+        ],
+        "exact": true
+      },
+      "base": {
+        "id": "HELDOUT-001",
+        "raw": "```json\n[\n    {\n        \"SKU\": \"1\",\n        \"GST\": 6,\n        \"Net\": null,\n        \"GstRate\": null,\n        \"NetAmount\": 6 * 100 / 100,\n        \"GstAmount\": null\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 3,\n        \"Net\": null,\n        \"GstRate\": null,\n        \"NetAmount\": 3 * 100 / 100,\n        \"GstAmount\": null\n    },\n    {\n        \"SKU\": \"1",
+        "exact": false
+      },
+      "lora": {
+        "id": "HELDOUT-001",
+        "raw": "[[\"P40326\",185],[\"P26509\",108],[\"P12072\",90],[\"P91353\",540],[\"P80517\",1800]]",
+        "exact": false
+      },
+      "repaired_rule": {
+        "values": [
+          [
+            "P26509",
+            185
+          ],
+          [
+            "P40326",
+            108
+          ],
+          [
+            "P80517",
+            90
+          ],
+          [
+            "P12072",
+            540
+          ],
+          [
+            "P91353",
+            348
+          ]
+        ],
+        "exact": true
+      }
+    },
+    {
+      "case": "merged_rows",
+      "expected": [
+        [
+          "P52345",
+          15
+        ],
+        [
+          "P22454",
+          355
+        ],
+        [
+          "P41820",
+          1008
+        ],
+        [
+          "P71048",
+          156
+        ]
+      ],
+      "rule": {
+        "values": null,
+        "exact": false,
+        "error": "invalid literal for int() with base 10: '15 355'"
+      },
+      "base": {
+        "id": "HELDOUT-002",
+        "raw": "```json\n[\n    {\n        \"SKU\": \"1\",\n        \"GST\": 0,\n        \"NET\": null,\n        \"GST_RATE\": null,\n        \"ITEM\": \"Item\"\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 3,\n        \"NET\": null,\n        \"GST_RATE\": null,\n        \"ITEM\": \"Canvas storage\"\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 1,\n        \"NET\": null,\n        \"GST_RATE\": null,\n        \"ITEM\": \"Net\"\n    },\n    {\n        \"SKU\":",
+        "exact": false
+      },
+      "lora": {
+        "id": "HELDOUT-002",
+        "raw": "[[\"P52345\",15],[\"P22454\",1300],[\"P71048\",1008],[\"P41820\",156]]",
+        "exact": false
+      },
+      "repaired_rule": {
+        "values": [
+          [
+            "P52345",
+            15
+          ],
+          [
+            "P22454",
+            355
+          ],
+          [
+            "P41820",
+            1008
+          ],
+          [
+            "P71048",
+            156
+          ]
+        ],
+        "exact": true
+      }
+    },
+    {
+      "case": "merged_rows",
+      "expected": [
+        [
+          "P24490",
+          1368
+        ],
+        [
+          "P35898",
+          1530
+        ],
+        [
+          "P68652",
+          1206
+        ]
+      ],
+      "rule": {
+        "values": null,
+        "exact": false,
+        "error": "invalid literal for int() with base 10: '1368 1530'"
+      },
+      "base": {
+        "id": "HELDOUT-003",
+        "raw": "```json\n[\n    {\n        \"SKU\": \"1\",\n        \"GST\": 6,\n        \"GST_RATE\": 0.06,\n        \"NET\": 8500\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 3,\n        \"GST_RATE\": 0.03,\n        \"NET\": 7600\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 1,\n        \"GST_RATE\": 0.01,\n        \"NET\": 0\n    }\n]\n```",
+        "exact": false
+      },
+      "lora": {
+        "id": "HELDOUT-003",
+        "raw": "[[\"P24490\",1530],[\"P35898\",1368],[\"P68652\",1206]]",
+        "exact": false
+      },
+      "repaired_rule": {
+        "values": [
+          [
+            "P24490",
+            1368
+          ],
+          [
+            "P35898",
+            1530
+          ],
+          [
+            "P68652",
+            1206
+          ]
+        ],
+        "exact": true
+      }
+    },
+    {
+      "case": "missing_cell",
+      "expected": [
+        [
+          "P92326",
+          165
+        ],
+        [
+          "P64979",
+          440
+        ],
+        [
+          "P56412",
+          400
+        ]
+      ],
+      "rule": {
+        "values": null,
+        "exact": false,
+        "error": "Tax and SKU rows did not align"
+      },
+      "base": {
+        "id": "HELDOUT-004",
+        "raw": "```json\n[\n    {\n        \"SKU\": \"1\",\n        \"GST\": 7,\n        \"GST_RATE\": 0.07,\n        \"NET\": 0.07 * 7\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 1,\n        \"GST_RATE\": 0.01,\n        \"NET\": 0.01 * 1\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 1,\n        \"GST_RATE\": 0.01,\n        \"NET\": 0.01 *",
+        "exact": false
+      },
+      "lora": {
+        "id": "HELDOUT-004",
+        "raw": "[[\"P64979\",440],[\"P92326\",5]]",
+        "exact": false
+      },
+      "repaired_rule": {
+        "values": [
+          [
+            "P92326",
+            165
+          ],
+          [
+            "P64979",
+            440
+          ],
+          [
+            "P56412",
+            400
+          ]
+        ],
+        "exact": true
+      }
+    },
+    {
+      "case": "missing_cell",
+      "expected": [
+        [
+          "P36211",
+          1062
+        ],
+        [
+          "P88973",
+          126
+        ],
+        [
+          "P56883",
+          48
+        ],
+        [
+          "P78300",
+          828
+        ]
+      ],
+      "rule": {
+        "values": null,
+        "exact": false,
+        "error": "Tax and SKU rows did not align"
+      },
+      "base": {
+        "id": "HELDOUT-005",
+        "raw": "```json\n[\n    {\n        \"SKU\": \"1\",\n        \"GST\": 6,\n        \"GST_RATE\": 0.06,\n        \"NET\": 700\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 0,\n        \"GST_RATE\": 0,\n        \"NET\": 0\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 1,\n        \"GST_RATE\": 0.03,\n        \"NET\": 300\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST",
+        "exact": false
+      },
+      "lora": {
+        "id": "HELDOUT-005",
+        "raw": "[[\"P88973\",126],[\"P36211\",18],[\"P78300\",400]]",
+        "exact": false
+      },
+      "repaired_rule": {
+        "values": [
+          [
+            "P36211",
+            1062
+          ],
+          [
+            "P88973",
+            126
+          ],
+          [
+            "P56883",
+            48
+          ],
+          [
+            "P78300",
+            828
+          ]
+        ],
+        "exact": true
+      }
+    },
+    {
+      "case": "split_page",
+      "expected": [
+        [
+          "P89390",
+          1314
+        ],
+        [
+          "P35866",
+          684
+        ],
+        [
+          "P69369",
+          288
+        ]
+      ],
+      "rule": {
+        "values": null,
+        "exact": false,
+        "error": "zip() argument 2 is shorter than argument 1"
+      },
+      "base": {
+        "id": "HELDOUT-006",
+        "raw": "```json\n[\n    {\n        \"SKU\": \"1\",\n        \"GST\": 1,\n        \"NET\": 0,\n        \"GST_RATE\": 100,\n        \"ITEM\": \"pouch\"\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 2,\n        \"NET\": 7300,\n        \"GST_RATE\": 100,\n        \"ITEM\": \"set\"\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 0,\n        \"NET\": 0,\n        \"GST_RATE\": 100,\n",
+        "exact": false
+      },
+      "lora": {
+        "id": "HELDOUT-006",
+        "raw": "[[\"P89390\",1314],[\"P35866\",288],[\"P69369\",2400]]",
+        "exact": false
+      },
+      "repaired_rule": {
+        "values": [
+          [
+            "P89390",
+            1314
+          ],
+          [
+            "P35866",
+            684
+          ],
+          [
+            "P69369",
+            288
+          ]
+        ],
+        "exact": true
+      }
+    },
+    {
+      "case": "split_page",
+      "expected": [
+        [
+          "P89667",
+          960
+        ],
+        [
+          "P27195",
+          54
+        ],
+        [
+          "P86586",
+          185
+        ]
+      ],
+      "rule": {
+        "values": null,
+        "exact": false,
+        "error": "zip() argument 2 is shorter than argument 1"
+      },
+      "base": {
+        "id": "HELDOUT-007",
+        "raw": "```json\n[\n    {\n        \"SKU\": \"1\",\n        \"GST\": 3,\n        \"Net\": 8000\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 2,\n        \"Net\": 3,\n        \"GstRate\": 89667 / 100\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 3,\n        \"Net\": 960\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 2,\n        \"Net\": 6,\n        \"G",
+        "exact": false
+      },
+      "lora": {
+        "id": "HELDOUT-007",
+        "raw": "[[\"P89667\",185],[\"P27195\",54],[\"P86586\",3700]]",
+        "exact": false
+      },
+      "repaired_rule": {
+        "values": [
+          [
+            "P89667",
+            960
+          ],
+          [
+            "P27195",
+            54
+          ],
+          [
+            "P86586",
+            185
+          ]
+        ],
+        "exact": true
+      }
+    },
+    {
+      "case": "clean",
+      "expected": [
+        [
+          "P67770",
+          852
+        ],
+        [
+          "P32739",
+          336
+        ],
+        [
+          "P16320",
+          480
+        ],
+        [
+          "P43128",
+          185
+        ],
+        [
+          "P15710",
+          1440
+        ]
+      ],
+      "rule": {
+        "values": [
+          [
+            "P67770",
+            852
+          ],
+          [
+            "P32739",
+            336
+          ],
+          [
+            "P16320",
+            480
+          ],
+          [
+            "P43128",
+            185
+          ],
+          [
+            "P15710",
+            1440
+          ]
+        ],
+        "exact": true
+      },
+      "base": {
+        "id": "HELDOUT-008",
+        "raw": "```json\n[\n    {\n        \"SKU\": \"1\",\n        \"GST\": 2,\n        \"NET\": 10\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 0,\n        \"NET\": 6\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 0,\n        \"NET\": 3\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 1,\n        \"NET\": 4\n    }\n]\n```",
+        "exact": false
+      },
+      "lora": {
+        "id": "HELDOUT-008",
+        "raw": "[[\"P32739\",1440],[\"P67770\",185],[\"P43128\",4000],[\"P15710\",3700],[\"P16320\",852]]",
+        "exact": false
+      },
+      "repaired_rule": {
+        "values": [
+          [
+            "P67770",
+            852
+          ],
+          [
+            "P32739",
+            336
+          ],
+          [
+            "P16320",
+            480
+          ],
+          [
+            "P43128",
+            185
+          ],
+          [
+            "P15710",
+            1440
+          ]
+        ],
+        "exact": true
+      }
+    },
+    {
+      "case": "clean",
+      "expected": [
+        [
+          "P14834",
+          72
+        ],
+        [
+          "P22283",
+          240
+        ],
+        [
+          "P71375",
+          810
+        ],
+        [
+          "P32584",
+          960
+        ]
+      ],
+      "rule": {
+        "values": [
+          [
+            "P14834",
+            72
+          ],
+          [
+            "P22283",
+            240
+          ],
+          [
+            "P71375",
+            810
+          ],
+          [
+            "P32584",
+            960
+          ]
+        ],
+        "exact": true
+      },
+      "base": {
+        "id": "HELDOUT-009",
+        "raw": "```json\n[\n    {\n        \"SKU\": \"P22283\",\n        \"GST\": 6,\n        \"Net\": 240\n    },\n    {\n        \"SKU\": \"P32584\",\n        \"GST\": 810,\n        \"Net\": 810\n    }\n]\n```",
+        "exact": false
+      },
+      "lora": {
+        "id": "HELDOUT-009",
+        "raw": "[[\"P22283\",250],[\"P14834\",240],[\"P32584\",810],[\"P71375\",960]]",
+        "exact": false
+      },
+      "repaired_rule": {
+        "values": [
+          [
+            "P14834",
+            72
+          ],
+          [
+            "P22283",
+            240
+          ],
+          [
+            "P71375",
+            810
+          ],
+          [
+            "P32584",
+            960
+          ]
+        ],
+        "exact": true
+      }
+    },
+    {
+      "case": "merged_rows",
+      "expected": [
+        [
+          "P65361",
+          864
+        ],
+        [
+          "P89371",
+          468
+        ],
+        [
+          "P96715",
+          810
+        ],
+        [
+          "P53352",
+          120
+        ]
+      ],
+      "rule": {
+        "values": null,
+        "exact": false,
+        "error": "invalid literal for int() with base 10: '864 468'"
+      },
+      "base": {
+        "id": "HELDOUT-010",
+        "raw": "```json\n[\n    {\n        \"SKU\": \"1\",\n        \"GST\": 0,\n        \"Net\": 0,\n        \"GstRate\": 0.01,\n        \"Items\": [\n            {\"Item\": \"Sleeve\", \"Amount\": 0},\n            {\"Item\": \"Pouch\", \"Amount\": 0}\n        ]\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 2,\n        \"Net\": 2 * 0.01,\n        \"GstRate\": 0.02,\n        \"Items\": [\n            {\"Item\": \"",
+        "exact": false
+      },
+      "lora": {
+        "id": "HELDOUT-010",
+        "raw": "[[\"P65361\",468],[\"P89371\",120],[\"P53352\",4500],[\"P96715\",2400]]",
+        "exact": false
+      },
+      "repaired_rule": {
+        "values": [
+          [
+            "P65361",
+            864
+          ],
+          [
+            "P89371",
+            468
+          ],
+          [
+            "P96715",
+            810
+          ],
+          [
+            "P53352",
+            120
+          ]
+        ],
+        "exact": true
+      }
+    },
+    {
+      "case": "merged_rows",
+      "expected": [
+        [
+          "P36689",
+          72
+        ],
+        [
+          "P11126",
+          360
+        ],
+        [
+          "P69576",
+          648
+        ]
+      ],
+      "rule": {
+        "values": null,
+        "exact": false,
+        "error": "invalid literal for int() with base 10: '72 360'"
+      },
+      "base": {
+        "id": "HELDOUT-011",
+        "raw": "```json\n[\n    {\n        \"SKU\": \"1\",\n        \"GST\": 0,\n        \"Net\": 0,\n        \"GstRate\": 0.01,\n        \"Items\": [\n            {\"Item\": \"ITEM\", \"Net\": 0},\n            {\"Item\": \"Sleeve\", \"Net\": 0}\n        ]\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 0,\n        \"Net\": 0,\n        \"GstRate\": 0.01,\n        \"Items\": [\n            {\"Item\": \"Sleeve\", \"Net\":",
+        "exact": false
+      },
+      "lora": {
+        "id": "HELDOUT-011",
+        "raw": "[[\"P11126\",360],[\"P36689\",648],[\"P69576\",72]]",
+        "exact": false
+      },
+      "repaired_rule": {
+        "values": [
+          [
+            "P36689",
+            72
+          ],
+          [
+            "P11126",
+            360
+          ],
+          [
+            "P69576",
+            648
+          ]
+        ],
+        "exact": true
+      }
+    },
+    {
+      "case": "missing_cell",
+      "expected": [
+        [
+          "P84919",
+          55
+        ],
+        [
+          "P10483",
+          1170
+        ],
+        [
+          "P90697",
+          48
+        ],
+        [
+          "P19182",
+          612
+        ]
+      ],
+      "rule": {
+        "values": null,
+        "exact": false,
+        "error": "Tax and SKU rows did not align"
+      },
+      "base": {
+        "id": "HELDOUT-012",
+        "raw": "```json\n[\n    {\n        \"SKU\": \"1\",\n        \"GST\": 4,\n        \"GST_RATE\": 0.04,\n        \"Net\": 1170\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 3,\n        \"GST_RATE\": 0.03,\n        \"Net\": 1100\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 6,\n        \"GST_RATE\": 0.06,\n        \"Net\": 6500\n    },\n    {\n        \"",
+        "exact": false
+      },
+      "lora": {
+        "id": "HELDOUT-012",
+        "raw": "[[\"P84919\",1170],[\"P10483\",1100],[\"P19182\",48],[\"P90697\",5100]]",
+        "exact": false
+      },
+      "repaired_rule": {
+        "values": [
+          [
+            "P84919",
+            55
+          ],
+          [
+            "P10483",
+            1170
+          ],
+          [
+            "P90697",
+            48
+          ],
+          [
+            "P19182",
+            612
+          ]
+        ],
+        "exact": true
+      }
+    },
+    {
+      "case": "missing_cell",
+      "expected": [
+        [
+          "P81209",
+          195
+        ],
+        [
+          "P17007",
+          85
+        ],
+        [
+          "P89022",
+          528
+        ],
+        [
+          "P46064",
+          144
+        ]
+      ],
+      "rule": {
+        "values": null,
+        "exact": false,
+        "error": "Tax and SKU rows did not align"
+      },
+      "base": {
+        "id": "HELDOUT-013",
+        "raw": "```json\n[\n    {\n        \"SKU\": \"1\",\n        \"GST\": 3,\n        \"GST_RATE\": 0.03,\n        \"Net\": 1700\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 1,\n        \"GST_RATE\": 0.01,\n        \"Net\": 144\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 0,\n        \"GST_RATE\": 0.00,\n        \"Net\": 1700\n    }\n]\n```\n\nThis JSON",
+        "exact": false
+      },
+      "lora": {
+        "id": "HELDOUT-013",
+        "raw": "[[\"P81209\",1700],[\"P17007\",144],[\"P89022\",528],[\"P46064\",800]]",
+        "exact": false
+      },
+      "repaired_rule": {
+        "values": [
+          [
+            "P81209",
+            195
+          ],
+          [
+            "P17007",
+            85
+          ],
+          [
+            "P89022",
+            528
+          ],
+          [
+            "P46064",
+            144
+          ]
+        ],
+        "exact": true
+      }
+    },
+    {
+      "case": "split_page",
+      "expected": [
+        [
+          "P20162",
+          198
+        ],
+        [
+          "P45297",
+          1098
+        ],
+        [
+          "P28531",
+          468
+        ]
+      ],
+      "rule": {
+        "values": null,
+        "exact": false,
+        "error": "zip() argument 2 is shorter than argument 1"
+      },
+      "base": {
+        "id": "HELDOUT-014",
+        "raw": "```json\n[\n    {\n        \"SKU\": \"1\",\n        \"GST\": 2,\n        \"NET\": 0\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 0,\n        \"NET\": 0\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 1,\n        \"NET\": 6\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 1,\n        \"NET\": 3\n    }\n]\n```\n\nThis JSON response contains three ordered pairs based on the provided data:\n\n1. **SKU**: 1\n",
+        "exact": false
+      },
+      "lora": {
+        "id": "HELDOUT-014",
+        "raw": "[[\"P45297\",198],[\"P20162\",1100],[\"P28531\",2600]]",
+        "exact": false
+      },
+      "repaired_rule": {
+        "values": [
+          [
+            "P20162",
+            198
+          ],
+          [
+            "P45297",
+            1098
+          ],
+          [
+            "P28531",
+            468
+          ]
+        ],
+        "exact": true
+      }
+    },
+    {
+      "case": "split_page",
+      "expected": [
+        [
+          "P20238",
+          1368
+        ],
+        [
+          "P80956",
+          80
+        ],
+        [
+          "P73781",
+          60
+        ],
+        [
+          "P21355",
+          666
+        ],
+        [
+          "P97249",
+          486
+        ]
+      ],
+      "rule": {
+        "values": null,
+        "exact": false,
+        "error": "zip() argument 2 is shorter than argument 1"
+      },
+      "base": {
+        "id": "HELDOUT-015",
+        "raw": "```json\n[\n    {\n        \"SKU\": \"1\",\n        \"GST\": 0,\n        \"NET\": null,\n        \"GST_RATE\": null,\n        \"ITEM\": \"ITEM\"\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 6,\n        \"NET\": null,\n        \"GST_RATE\": null,\n        \"ITEM\": \"ITEM\"\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 1,\n        \"NET\": null,\n        \"GST_RATE\": null,\n        \"ITEM\": \"ITEM\"\n    },\n    {\n        \"SKU\": \"",
+        "exact": false
+      },
+      "lora": {
+        "id": "HELDOUT-015",
+        "raw": "[[\"P80956\",1368],[\"P20238\",1600],[\"P21355\",1368],[\"P73781\",60],[\"P97249\",2700]]",
+        "exact": false
+      },
+      "repaired_rule": {
+        "values": [
+          [
+            "P20238",
+            1368
+          ],
+          [
+            "P80956",
+            80
+          ],
+          [
+            "P73781",
+            60
+          ],
+          [
+            "P21355",
+            666
+          ],
+          [
+            "P97249",
+            486
+          ]
+        ],
+        "exact": true
+      }
+    },
+    {
+      "case": "clean",
+      "expected": [
+        [
+          "P10222",
+          492
+        ],
+        [
+          "P74670",
+          528
+        ],
+        [
+          "P14856",
+          1080
+        ],
+        [
+          "P44626",
+          1566
+        ]
+      ],
+      "rule": {
+        "values": [
+          [
+            "P10222",
+            492
+          ],
+          [
+            "P74670",
+            528
+          ],
+          [
+            "P14856",
+            1080
+          ],
+          [
+            "P44626",
+            1566
+          ]
+        ],
+        "exact": true
+      },
+      "base": {
+        "id": "HELDOUT-016",
+        "raw": "```json\n[\n    {\n        \"SKU\": \"P10222\",\n        \"GST\": 1,\n        \"Net\": 10222\n    },\n    {\n        \"SKU\": \"P10222\",\n        \"GST\": 3,\n        \"Net\": 10222\n    },\n    {\n        \"SKU\": \"P10222\",\n        \"GST\": 7,\n        \"Net\": 10222\n    }\n]\n```\n\nThis JSON array contains the extracted ordered JSON pairs based on the provided guidelines:\n- The first element",
+        "exact": false
+      },
+      "lora": {
+        "id": "HELDOUT-016",
+        "raw": "[[\"P10222\",4100],[\"P74670\",1566],[\"P44626\",1080],[\"P14856\",8700]]",
+        "exact": false
+      },
+      "repaired_rule": {
+        "values": [
+          [
+            "P10222",
+            492
+          ],
+          [
+            "P74670",
+            528
+          ],
+          [
+            "P14856",
+            1080
+          ],
+          [
+            "P44626",
+            1566
+          ]
+        ],
+        "exact": true
+      }
+    },
+    {
+      "case": "clean",
+      "expected": [
+        [
+          "P69089",
+          1278
+        ],
+        [
+          "P86451",
+          1422
+        ],
+        [
+          "P90870",
+          225
+        ]
+      ],
+      "rule": {
+        "values": [
+          [
+            "P69089",
+            1278
+          ],
+          [
+            "P86451",
+            1422
+          ],
+          [
+            "P90870",
+            225
+          ]
+        ],
+        "exact": true
+      },
+      "base": {
+        "id": "HELDOUT-017",
+        "raw": "```json\n[\n    {\n        \"SKU\": \"1\",\n        \"GST\": 0,\n        \"NET\": 0\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 3,\n        \"NET\": 1422\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 2,\n        \"NET\": 1278\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 1,\n        \"NET\": 7900\n    }\n]\n```",
+        "exact": false
+      },
+      "lora": {
+        "id": "HELDOUT-017",
+        "raw": "[[\"P86451\",1278],[\"P69089\",1422],[\"P90870\",225]]",
+        "exact": false
+      },
+      "repaired_rule": {
+        "values": [
+          [
+            "P69089",
+            1278
+          ],
+          [
+            "P86451",
+            1422
+          ],
+          [
+            "P90870",
+            225
+          ]
+        ],
+        "exact": true
+      }
+    },
+    {
+      "case": "merged_rows",
+      "expected": [
+        [
+          "P64178",
+          205
+        ],
+        [
+          "P46470",
+          414
+        ],
+        [
+          "P78634",
+          370
+        ]
+      ],
+      "rule": {
+        "values": null,
+        "exact": false,
+        "error": "invalid literal for int() with base 10: '205 414'"
+      },
+      "base": {
+        "id": "HELDOUT-018",
+        "raw": "```json\n[\n    {\n        \"SKU\": \"1\",\n        \"GST\": 2,\n        \"Net\": 0\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 6,\n        \"Net\": 2300\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 0,\n        \"Net\": 0\n    }\n]\n```\n\nThis JSON response contains three pairs of data as requested:\n\n1. The first pair `[{\"SKU\": \"1\", \"GST\": 2, \"Net\": 0}]` represents a single item where the GST",
+        "exact": false
+      },
+      "lora": {
+        "id": "HELDOUT-018",
+        "raw": "[[\"P64178\",2300],[\"P46470\",414],[\"P78634\",205]]",
+        "exact": false
+      },
+      "repaired_rule": {
+        "values": [
+          [
+            "P64178",
+            205
+          ],
+          [
+            "P46470",
+            414
+          ],
+          [
+            "P78634",
+            370
+          ]
+        ],
+        "exact": true
+      }
+    },
+    {
+      "case": "merged_rows",
+      "expected": [
+        [
+          "P29771",
+          72
+        ],
+        [
+          "P65539",
+          225
+        ],
+        [
+          "P86661",
+          732
+        ],
+        [
+          "P17641",
+          335
+        ],
+        [
+          "P56528",
+          876
+        ]
+      ],
+      "rule": {
+        "values": null,
+        "exact": false,
+        "error": "invalid literal for int() with base 10: '72 225'"
+      },
+      "base": {
+        "id": "HELDOUT-019",
+        "raw": "```json\n[\n    {\n        \"SKU\": \"1\",\n        \"GST\": 3,\n        \"GST_RATE\": 0.03,\n        \"NET\": 0.03 * 0.03,\n        \"GST\": 3,\n        \"GST_RATE\": 0.03,\n        \"NET\": 0.03 * 0.03,\n        \"GST\": 3,\n        \"GST_RATE\": 0.03,\n        \"NET\": 0.03 * 0.03,\n        \"GST\": 3,\n        \"G",
+        "exact": false
+      },
+      "lora": {
+        "id": "HELDOUT-019",
+        "raw": "[[\"P29771\",65539],[\"P65539\",6100],[\"P86661\",17641],[\"P17641\",876],[\"P56528\",732]]",
+        "exact": false
+      },
+      "repaired_rule": {
+        "values": [
+          [
+            "P29771",
+            72
+          ],
+          [
+            "P65539",
+            225
+          ],
+          [
+            "P86661",
+            732
+          ],
+          [
+            "P17641",
+            335
+          ],
+          [
+            "P56528",
+            876
+          ]
+        ],
+        "exact": true
+      }
+    },
+    {
+      "case": "missing_cell",
+      "expected": [
+        [
+          "P75899",
+          265
+        ],
+        [
+          "P23537",
+          435
+        ],
+        [
+          "P30079",
+          1314
+        ],
+        [
+          "P76377",
+          165
+        ]
+      ],
+      "rule": {
+        "values": null,
+        "exact": false,
+        "error": "Tax and SKU rows did not align"
+      },
+      "base": {
+        "id": "HELDOUT-020",
+        "raw": "```json\n[\n    {\n        \"SKU\": \"1\",\n        \"GST\": 2,\n        \"Net\": 0\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 0,\n        \"Net\": 3,\n        \"GstRate\": 6,\n        \"Net\": 6\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 1,\n        \"Net\": 6,\n        \"GstRate\": 0,\n        \"Net\": 0\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 0,\n       ",
+        "exact": false
+      },
+      "lora": {
+        "id": "HELDOUT-020",
+        "raw": "[[\"P23537\",1314],[\"P75899\",165],[\"P76377\",5300]]",
+        "exact": false
+      },
+      "repaired_rule": {
+        "values": [
+          [
+            "P75899",
+            265
+          ],
+          [
+            "P23537",
+            435
+          ],
+          [
+            "P30079",
+            1314
+          ],
+          [
+            "P76377",
+            165
+          ]
+        ],
+        "exact": true
+      }
+    },
+    {
+      "case": "missing_cell",
+      "expected": [
+        [
+          "P85667",
+          155
+        ],
+        [
+          "P56223",
+          168
+        ],
+        [
+          "P49851",
+          390
+        ],
+        [
+          "P72127",
+          200
+        ],
+        [
+          "P87081",
+          355
+        ]
+      ],
+      "rule": {
+        "values": null,
+        "exact": false,
+        "error": "Tax and SKU rows did not align"
+      },
+      "base": {
+        "id": "HELDOUT-021",
+        "raw": "```json\n[\n    {\n        \"SKU\": \"1\",\n        \"GST\": 2,\n        \"Net\": 1400\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 1,\n        \"Net\": 6\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 7,\n        \"Net\": 3100\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 1,\n        \"Net\": 3\n    }\n]\n```\n\nThis JSON response contains the extracted ordered JSON pairs based on the provided data structure",
+        "exact": false
+      },
+      "lora": {
+        "id": "HELDOUT-021",
+        "raw": "[[\"P85667\",1400],[\"P56223\",168],[\"P72127\",355],[\"P49851\",200],[\"P87081\",7100]]",
+        "exact": false
+      },
+      "repaired_rule": {
+        "values": [
+          [
+            "P85667",
+            155
+          ],
+          [
+            "P56223",
+            168
+          ],
+          [
+            "P49851",
+            390
+          ],
+          [
+            "P72127",
+            200
+          ],
+          [
+            "P87081",
+            355
+          ]
+        ],
+        "exact": true
+      }
+    },
+    {
+      "case": "split_page",
+      "expected": [
+        [
+          "P23300",
+          410
+        ],
+        [
+          "P75026",
+          522
+        ],
+        [
+          "P72800",
+          20
+        ],
+        [
+          "P37396",
+          396
+        ],
+        [
+          "P97852",
+          486
+        ]
+      ],
+      "rule": {
+        "values": null,
+        "exact": false,
+        "error": "zip() argument 2 is shorter than argument 1"
+      },
+      "base": {
+        "id": "HELDOUT-022",
+        "raw": "```json\n[\n    {\n        \"SKU\": \"1\",\n        \"GST\": 2,\n        \"Net\": 8200\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 1,\n        \"Net\": 10\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": \"0\",\n        \"Net\": 2900\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": \"2\",\n        \"Net\": 2700\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": \"",
+        "exact": false
+      },
+      "lora": {
+        "id": "HELDOUT-022",
+        "raw": "[[\"P75026\",2900],[\"P23300\",410],[\"P97852\",2200],[\"P37396\",396],[\"P72800\",486]]",
+        "exact": false
+      },
+      "repaired_rule": {
+        "values": [
+          [
+            "P23300",
+            410
+          ],
+          [
+            "P75026",
+            522
+          ],
+          [
+            "P72800",
+            20
+          ],
+          [
+            "P37396",
+            396
+          ],
+          [
+            "P97852",
+            486
+          ]
+        ],
+        "exact": true
+      }
+    },
+    {
+      "case": "split_page",
+      "expected": [
+        [
+          "P12238",
+          35
+        ],
+        [
+          "P25881",
+          30
+        ],
+        [
+          "P91621",
+          288
+        ],
+        [
+          "P71019",
+          375
+        ],
+        [
+          "P10570",
+          72
+        ]
+      ],
+      "rule": {
+        "values": null,
+        "exact": false,
+        "error": "zip() argument 2 is shorter than argument 1"
+      },
+      "base": {
+        "id": "HELDOUT-023",
+        "raw": "```json\n[\n    {\n        \"SKU\": \"1\",\n        \"GST\": 6,\n        \"Net\": 600\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 0,\n        \"Net\": 0\n    },\n    {\n        \"SKU\": \"1\",\n        \"GST\": 0,\n        \"Net\": 0\n    }\n]\n```\n\nThis JSON response contains three orders:\n1. Order with SKU 1, GST 6, Net 600\n2. Order with SKU 1, GST 0, Net 0\n3. Order",
+        "exact": false
+      },
+      "lora": {
+        "id": "HELDOUT-023",
+        "raw": "[[\"P12238\",35],[\"P25881\",375],[\"P71019\",288],[\"P10570\",72],[\"P91621\",1600]]",
+        "exact": false
+      },
+      "repaired_rule": {
+        "values": [
+          [
+            "P12238",
+            35
+          ],
+          [
+            "P25881",
+            30
+          ],
+          [
+            "P91621",
+            288
+          ],
+          [
+            "P71019",
+            375
+          ],
+          [
+            "P10570",
+            72
+          ]
+        ],
+        "exact": true
+      }
+    }
+  ]
+}

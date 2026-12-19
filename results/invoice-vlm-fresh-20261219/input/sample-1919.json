@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_01919",
+  "layout": "thermal",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"3140\", \"invoice_date\": \"2026-07-22\", \"supplier\": {\"name\": \"Ganesh Agencies\", \"gstin\": \"33SGZFA8718L4ZT\", \"address\": \"193, Market Yard, Chennai - 643011\", \"state\": null, \"state_code\": null}, \"buyer\": {\"name\": \"Balaji Distributors\", \"gstin\": \"33MMRPD3303X9ZY\", \"address\": null, \"state\": null, \"state_code\": null}, \"place_of_supply\": \"Tamil Nadu (33)\", \"supply_type\": \"intra_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Refined Sunflower Oil 15L\", \"hsn_sac\": \"1512\", \"quantity\": 12.0, \"unit\": \"TIN\", \"rate\": 1948.0, \"taxable_value\": 23376.0, \"gst_rate\": 5.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": null, \"total\": null}, {\"description\": \"Split AC 1.5 Ton\", \"hsn_sac\": \"8415\", \"quantity\": 3.0, \"unit\": \"PCS\", \"rate\": 32944.0, \"taxable_value\": 98832.0, \"gst_rate\": 18.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": null, \"total\": null}], \"totals\": {\"taxable_value\": 122208.0, \"cgst\": 9479.28, \"sgst\": 9479.28, \"igst\": 0.0, \"round_off\": 0.44, \"grand_total\": 141167.0}}"
+}

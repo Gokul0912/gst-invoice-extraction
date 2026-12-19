@@ -1,0 +1,262 @@
+{
+  "totals": {
+    "correct": 45,
+    "wrong": 0,
+    "withheld": 44,
+    "extra": 0,
+    "exact": 14,
+    "invoices": 25
+  },
+  "samples": [
+    {
+      "sample": "sample-1895",
+      "pass": "vlm",
+      "correct": 2,
+      "wrong": 0,
+      "withheld": 0,
+      "extra": 0,
+      "exact": 1,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1897",
+      "pass": "vlm",
+      "correct": 3,
+      "wrong": 0,
+      "withheld": 0,
+      "extra": 0,
+      "exact": 1,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1906",
+      "pass": "vlm",
+      "correct": 6,
+      "wrong": 0,
+      "withheld": 0,
+      "extra": 0,
+      "exact": 1,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1907",
+      "pass": "vlm",
+      "correct": 5,
+      "wrong": 0,
+      "withheld": 0,
+      "extra": 0,
+      "exact": 1,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1909",
+      "pass": "vlm",
+      "correct": 0,
+      "wrong": 0,
+      "withheld": 5,
+      "extra": 0,
+      "exact": 0,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1910",
+      "pass": "vlm",
+      "correct": 5,
+      "wrong": 0,
+      "withheld": 0,
+      "extra": 0,
+      "exact": 1,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1912",
+      "pass": "vlm",
+      "correct": 1,
+      "wrong": 0,
+      "withheld": 0,
+      "extra": 0,
+      "exact": 1,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1913",
+      "pass": "vlm",
+      "correct": 2,
+      "wrong": 0,
+      "withheld": 0,
+      "extra": 0,
+      "exact": 1,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1914",
+      "pass": "vlm",
+      "correct": 3,
+      "wrong": 0,
+      "withheld": 0,
+      "extra": 0,
+      "exact": 1,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1915",
+      "pass": "vlm",
+      "correct": 0,
+      "wrong": 0,
+      "withheld": 4,
+      "extra": 0,
+      "exact": 0,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1916",
+      "pass": "vlm",
+      "correct": 4,
+      "wrong": 0,
+      "withheld": 0,
+      "extra": 0,
+      "exact": 1,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1918",
+      "pass": "vlm",
+      "correct": 0,
+      "wrong": 0,
+      "withheld": 3,
+      "extra": 0,
+      "exact": 0,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1919",
+      "pass": "vlm",
+      "correct": 0,
+      "wrong": 0,
+      "withheld": 2,
+      "extra": 0,
+      "exact": 0,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1922",
+      "pass": "vlm",
+      "correct": 1,
+      "wrong": 0,
+      "withheld": 0,
+      "extra": 0,
+      "exact": 1,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1923",
+      "pass": "vlm",
+      "correct": 0,
+      "wrong": 0,
+      "withheld": 8,
+      "extra": 0,
+      "exact": 0,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1924",
+      "pass": "vlm",
+      "correct": 0,
+      "wrong": 0,
+      "withheld": 4,
+      "extra": 0,
+      "exact": 0,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1926",
+      "pass": "vlm",
+      "correct": 2,
+      "wrong": 0,
+      "withheld": 0,
+      "extra": 0,
+      "exact": 1,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1931",
+      "pass": "vlm",
+      "correct": 3,
+      "wrong": 0,
+      "withheld": 0,
+      "extra": 0,
+      "exact": 1,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1932",
+      "pass": "vlm",
+      "correct": 0,
+      "wrong": 0,
+      "withheld": 3,
+      "extra": 0,
+      "exact": 0,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1933",
+      "pass": "vlm",
+      "correct": 1,
+      "wrong": 0,
+      "withheld": 3,
+      "extra": 0,
+      "exact": 0,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1934",
+      "pass": "vlm",
+      "correct": 0,
+      "wrong": 0,
+      "withheld": 6,
+      "extra": 0,
+      "exact": 0,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1935",
+      "pass": "vlm",
+      "correct": 0,
+      "wrong": 0,
+      "withheld": 5,
+      "extra": 0,
+      "exact": 0,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1936",
+      "pass": "vlm",
+      "correct": 4,
+      "wrong": 0,
+      "withheld": 0,
+      "extra": 0,
+      "exact": 1,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1941",
+      "pass": "vlm",
+      "correct": 3,
+      "wrong": 0,
+      "withheld": 0,
+      "extra": 0,
+      "exact": 1,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1943",
+      "pass": "vlm",
+      "correct": 0,
+      "wrong": 0,
+      "withheld": 1,
+      "extra": 0,
+      "exact": 0,
+      "invoices": 1
+    }
+  ]
+}

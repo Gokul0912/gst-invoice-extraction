@@ -1,0 +1,736 @@
+﻿{
+    "engine":  "Windows OCR",
+    "language":  "en-US",
+    "lines":  [
+                  {
+                      "text":  "NAVKAR SONS",
+                      "words":  [
+                                    {
+                                        "text":  "NAVKAR",
+                                        "x":  57,
+                                        "y":  63,
+                                        "width":  96,
+                                        "height":  17
+                                    },
+                                    {
+                                        "text":  "SONS",
+                                        "x":  199,
+                                        "y":  63,
+                                        "width":  61,
+                                        "height":  17
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "Bazaar. Howrah",
+                      "words":  [
+                                    {
+                                        "text":  "Bazaar.",
+                                        "x":  160,
+                                        "y":  96,
+                                        "width":  66,
+                                        "height":  13
+                                    },
+                                    {
+                                        "text":  "Howrah",
+                                        "x":  241,
+                                        "y":  96,
+                                        "width":  60,
+                                        "height":  12
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "GStrs: i9VJLPA6S64XIZ2",
+                      "words":  [
+                                    {
+                                        "text":  "GStrs:",
+                                        "x":  57,
+                                        "y":  117,
+                                        "width":  58,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "i9VJLPA6S64XIZ2",
+                                        "x":  129,
+                                        "y":  116,
+                                        "width":  151,
+                                        "height":  12
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "State: W•\u0027t Bengal, Code:",
+                      "words":  [
+                                    {
+                                        "text":  "State:",
+                                        "x":  57,
+                                        "y":  137,
+                                        "width":  59,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "W•\u0027t",
+                                        "x":  128,
+                                        "y":  137,
+                                        "width":  40,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "Bengal,",
+                                        "x":  180,
+                                        "y":  137,
+                                        "width":  67,
+                                        "height":  14
+                                    },
+                                    {
+                                        "text":  "Code:",
+                                        "x":  261,
+                                        "y":  137,
+                                        "width":  48,
+                                        "height":  11
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "Ganesh rnduseri•• Led",
+                      "words":  [
+                                    {
+                                        "text":  "Ganesh",
+                                        "x":  56,
+                                        "y":  206,
+                                        "width":  62,
+                                        "height":  12
+                                    },
+                                    {
+                                        "text":  "rnduseri••",
+                                        "x":  129,
+                                        "y":  206,
+                                        "width":  101,
+                                        "height":  13
+                                    },
+                                    {
+                                        "text":  "Led",
+                                        "x":  281,
+                                        "y":  206,
+                                        "width":  32,
+                                        "height":  13
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "28\u0027, Yasket Yard. Jaipur",
+                      "words":  [
+                                    {
+                                        "text":  "28\u0027,",
+                                        "x":  58,
+                                        "y":  228,
+                                        "width":  36,
+                                        "height":  14
+                                    },
+                                    {
+                                        "text":  "Yasket",
+                                        "x":  108,
+                                        "y":  228,
+                                        "width":  60,
+                                        "height":  13
+                                    },
+                                    {
+                                        "text":  "Yard.",
+                                        "x":  180,
+                                        "y":  228,
+                                        "width":  46,
+                                        "height":  14
+                                    },
+                                    {
+                                        "text":  "Jaipur",
+                                        "x":  241,
+                                        "y":  229,
+                                        "width":  59,
+                                        "height":  14
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "TAX",
+                      "words":  [
+                                    {
+                                        "text":  "TAX",
+                                        "x":  747,
+                                        "y":  62,
+                                        "width":  48,
+                                        "height":  18
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "INVOICE",
+                      "words":  [
+                                    {
+                                        "text":  "INVOICE",
+                                        "x":  812,
+                                        "y":  62,
+                                        "width":  107,
+                                        "height":  18
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "19",
+                      "words":  [
+                                    {
+                                        "text":  "19",
+                                        "x":  324,
+                                        "y":  136,
+                                        "width":  18,
+                                        "height":  12
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "- 322020",
+                      "words":  [
+                                    {
+                                        "text":  "-",
+                                        "x":  313,
+                                        "y":  233,
+                                        "width":  8,
+                                        "height":  3
+                                    },
+                                    {
+                                        "text":  "322020",
+                                        "x":  334,
+                                        "y":  228,
+                                        "width":  59,
+                                        "height":  12
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "State: Ra\u0027\"than, Code: 08",
+                      "words":  [
+                                    {
+                                        "text":  "State:",
+                                        "x":  58,
+                                        "y":  273,
+                                        "width":  57,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "Ra\u0027\"than,",
+                                        "x":  129,
+                                        "y":  272,
+                                        "width":  98,
+                                        "height":  15
+                                    },
+                                    {
+                                        "text":  "Code:",
+                                        "x":  240,
+                                        "y":  272,
+                                        "width":  49,
+                                        "height":  12
+                                    },
+                                    {
+                                        "text":  "08",
+                                        "x":  302,
+                                        "y":  272,
+                                        "width":  19,
+                                        "height":  12
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "I ••fln.d Oil",
+                      "words":  [
+                                    {
+                                        "text":  "I",
+                                        "x":  88,
+                                        "y":  371,
+                                        "width":  2,
+                                        "height":  9
+                                    },
+                                    {
+                                        "text":  "••fln.d",
+                                        "x":  93,
+                                        "y":  371,
+                                        "width":  60,
+                                        "height":  10
+                                    },
+                                    {
+                                        "text":  "Oil",
+                                        "x":  248,
+                                        "y":  371,
+                                        "width":  25,
+                                        "height":  11
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "i. 915.00",
+                      "words":  [
+                                    {
+                                        "text":  "i.",
+                                        "x":  519,
+                                        "y":  371,
+                                        "width":  12,
+                                        "height":  12
+                                    },
+                                    {
+                                        "text":  "915.00",
+                                        "x":  535,
+                                        "y":  371,
+                                        "width":  50,
+                                        "height":  10
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "Piace of Supply:",
+                      "words":  [
+                                    {
+                                        "text":  "Piace",
+                                        "x":  599,
+                                        "y":  231,
+                                        "width":  50,
+                                        "height":  12
+                                    },
+                                    {
+                                        "text":  "of",
+                                        "x":  659,
+                                        "y":  231,
+                                        "width":  20,
+                                        "height":  12
+                                    },
+                                    {
+                                        "text":  "Supply:",
+                                        "x":  690,
+                                        "y":  231,
+                                        "width":  68,
+                                        "height":  15
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "R•ver•• Charge :",
+                      "words":  [
+                                    {
+                                        "text":  "R•ver••",
+                                        "x":  598,
+                                        "y":  255,
+                                        "width":  71,
+                                        "height":  12
+                                    },
+                                    {
+                                        "text":  "Charge",
+                                        "x":  679,
+                                        "y":  255,
+                                        "width":  61,
+                                        "height":  15
+                                    },
+                                    {
+                                        "text":  ":",
+                                        "x":  744,
+                                        "y":  258,
+                                        "width":  4,
+                                        "height":  9
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "eo•.os",
+                      "words":  [
+                                    {
+                                        "text":  "eo•.os",
+                                        "x":  646,
+                                        "y":  342,
+                                        "width":  50,
+                                        "height":  11
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "n.uo.oo",
+                      "words":  [
+                                    {
+                                        "text":  "n.uo.oo",
+                                        "x":  621,
+                                        "y":  371,
+                                        "width":  75,
+                                        "height":  12
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "Taxable Value",
+                      "words":  [
+                                    {
+                                        "text":  "Taxable",
+                                        "x":  625,
+                                        "y":  429,
+                                        "width":  70,
+                                        "height":  13
+                                    },
+                                    {
+                                        "text":  "Value",
+                                        "x":  706,
+                                        "y":  429,
+                                        "width":  51,
+                                        "height":  13
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  ":gsr",
+                      "words":  [
+                                    {
+                                        "text":  ":gsr",
+                                        "x":  626,
+                                        "y":  455,
+                                        "width":  39,
+                                        "height":  12
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "Grand Toul",
+                      "words":  [
+                                    {
+                                        "text":  "Grand",
+                                        "x":  624,
+                                        "y":  504,
+                                        "width":  52,
+                                        "height":  12
+                                    },
+                                    {
+                                        "text":  "Toul",
+                                        "x":  686,
+                                        "y":  504,
+                                        "width":  50,
+                                        "height":  12
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "4830",
+                      "words":  [
+                                    {
+                                        "text":  "4830",
+                                        "x":  775,
+                                        "y":  184,
+                                        "width":  38,
+                                        "height":  12
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "28/08/2026",
+                      "words":  [
+                                    {
+                                        "text":  "28/08/2026",
+                                        "x":  775,
+                                        "y":  207,
+                                        "width":  100,
+                                        "height":  13
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "Ra\u0027asthan (0B)",
+                      "words":  [
+                                    {
+                                        "text":  "Ra\u0027asthan",
+                                        "x":  774,
+                                        "y":  231,
+                                        "width":  91,
+                                        "height":  15
+                                    },
+                                    {
+                                        "text":  "(0B)",
+                                        "x":  879,
+                                        "y":  231,
+                                        "width":  34,
+                                        "height":  14
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "tøst",
+                      "words":  [
+                                    {
+                                        "text":  "tøst",
+                                        "x":  880,
+                                        "y":  315,
+                                        "width":  33,
+                                        "height":  11
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "so. so",
+                      "words":  [
+                                    {
+                                        "text":  "so.",
+                                        "x":  863,
+                                        "y":  370,
+                                        "width":  30,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "so",
+                                        "x":  897,
+                                        "y":  370,
+                                        "width":  15,
+                                        "height":  11
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "39. as .05",
+                      "words":  [
+                                    {
+                                        "text":  "39.",
+                                        "x":  823,
+                                        "y":  429,
+                                        "width":  25,
+                                        "height":  14
+                                    },
+                                    {
+                                        "text":  "as",
+                                        "x":  853,
+                                        "y":  429,
+                                        "width":  28,
+                                        "height":  13
+                                    },
+                                    {
+                                        "text":  ".05",
+                                        "x":  886,
+                                        "y":  429,
+                                        "width":  26,
+                                        "height":  12
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "s, 549.95",
+                      "words":  [
+                                    {
+                                        "text":  "s,",
+                                        "x":  833,
+                                        "y":  454,
+                                        "width":  15,
+                                        "height":  14
+                                    },
+                                    {
+                                        "text":  "549.95",
+                                        "x":  853,
+                                        "y":  454,
+                                        "width":  59,
+                                        "height":  12
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "RS. 44,168.00",
+                      "words":  [
+                                    {
+                                        "text":  "RS.",
+                                        "x":  780,
+                                        "y":  505,
+                                        "width":  28,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "44,168.00",
+                                        "x":  822,
+                                        "y":  504,
+                                        "width":  91,
+                                        "height":  14
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "Amount",
+                      "words":  [
+                                    {
+                                        "text":  "Amount",
+                                        "x":  56,
+                                        "y":  538,
+                                        "width":  61,
+                                        "height":  11
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "Rupees Forty Four thou\u0027and Seven Hundred Sixty Eight Only",
+                      "words":  [
+                                    {
+                                        "text":  "Rupees",
+                                        "x":  231,
+                                        "y":  538,
+                                        "width":  59,
+                                        "height":  14
+                                    },
+                                    {
+                                        "text":  "Forty",
+                                        "x":  302,
+                                        "y":  538,
+                                        "width":  50,
+                                        "height":  14
+                                    },
+                                    {
+                                        "text":  "Four",
+                                        "x":  364,
+                                        "y":  538,
+                                        "width":  38,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "thou\u0027and",
+                                        "x":  414,
+                                        "y":  537,
+                                        "width":  81,
+                                        "height":  12
+                                    },
+                                    {
+                                        "text":  "Seven",
+                                        "x":  506,
+                                        "y":  538,
+                                        "width":  50,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "Hundred",
+                                        "x":  567,
+                                        "y":  537,
+                                        "width":  71,
+                                        "height":  12
+                                    },
+                                    {
+                                        "text":  "Sixty",
+                                        "x":  649,
+                                        "y":  538,
+                                        "width":  50,
+                                        "height":  14
+                                    },
+                                    {
+                                        "text":  "Eight",
+                                        "x":  710,
+                                        "y":  537,
+                                        "width":  49,
+                                        "height":  15
+                                    },
+                                    {
+                                        "text":  "Only",
+                                        "x":  770,
+                                        "y":  537,
+                                        "width":  41,
+                                        "height":  15
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "that actual the",
+                      "words":  [
+                                    {
+                                        "text":  "that",
+                                        "x":  264,
+                                        "y":  1209,
+                                        "width":  33,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "actual",
+                                        "x":  505,
+                                        "y":  1209,
+                                        "width":  51,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "the",
+                                        "x":  644,
+                                        "y":  1209,
+                                        "width":  24,
+                                        "height":  11
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "•nd true and eort•et.",
+                      "words":  [
+                                    {
+                                        "text":  "•nd",
+                                        "x":  272,
+                                        "y":  1228,
+                                        "width":  26,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "true",
+                                        "x":  523,
+                                        "y":  1229,
+                                        "width":  34,
+                                        "height":  10
+                                    },
+                                    {
+                                        "text":  "and",
+                                        "x":  566,
+                                        "y":  1228,
+                                        "width":  25,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "eort•et.",
+                                        "x":  601,
+                                        "y":  1229,
+                                        "width":  65,
+                                        "height":  10
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "Sons",
+                      "words":  [
+                                    {
+                                        "text":  "Sons",
+                                        "x":  878,
+                                        "y":  1210,
+                                        "width":  41,
+                                        "height":  12
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "Author i sed Signatory",
+                      "words":  [
+                                    {
+                                        "text":  "Author",
+                                        "x":  715,
+                                        "y":  1288,
+                                        "width":  60,
+                                        "height":  12
+                                    },
+                                    {
+                                        "text":  "i",
+                                        "x":  778,
+                                        "y":  1289,
+                                        "width":  7,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "sed",
+                                        "x":  788,
+                                        "y":  1288,
+                                        "width":  29,
+                                        "height":  12
+                                    },
+                                    {
+                                        "text":  "Signatory",
+                                        "x":  828,
+                                        "y":  1289,
+                                        "width":  92,
+                                        "height":  15
+                                    }
+                                ]
+                  }
+              ]
+}

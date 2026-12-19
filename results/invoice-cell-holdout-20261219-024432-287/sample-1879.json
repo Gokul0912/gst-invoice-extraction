@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_01879",
+  "layout": "classic",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"205\", \"invoice_date\": \"2025-11-19\", \"supplier\": {\"name\": \"Navkar Agencies\", \"gstin\": \"07AULFA1464L2Z4\", \"address\": \"26, Station Road, New Delhi - 110012\", \"state\": \"Delhi\", \"state_code\": \"07\"}, \"buyer\": {\"name\": \"Vinayaka Corporation\", \"gstin\": \"08CVGFM1711P1ZU\", \"address\": \"389, Station Road, Udaipur - 313041\", \"state\": \"Rajasthan\", \"state_code\": \"08\"}, \"place_of_supply\": \"Rajasthan (08)\", \"supply_type\": \"inter_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Basmati Rice 25kg Bag\", \"hsn_sac\": \"1006\", \"quantity\": 1.0, \"unit\": \"BAG\", \"rate\": 2320.58, \"taxable_value\": 2320.58, \"gst_rate\": 5.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": 116.03, \"total\": null}, {\"description\": \"Plastic Chair\", \"hsn_sac\": \"9401\", \"quantity\": 5.0, \"unit\": \"PCS\", \"rate\": 796.0, \"taxable_value\": 3980.0, \"gst_rate\": 18.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": 716.4, \"total\": null}], \"totals\": {\"taxable_value\": 6300.58, \"cgst\": 0.0, \"sgst\": 0.0, \"igst\": 832.43, \"round_off\": -0.01, \"grand_total\": 7133.0}}"
+}

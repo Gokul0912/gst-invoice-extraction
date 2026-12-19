@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_00957",
+  "layout": "classic",
+  "level": "scan",
+  "label": "{\"invoice_number\": \"202526/00029\", \"invoice_date\": \"2026-01-10\", \"supplier\": {\"name\": \"Krishna Marketing\", \"gstin\": \"07IDYCS7656L4ZQ\", \"address\": \"4, Gandhi Nagar, New Delhi - 110097\", \"state\": \"Delhi\", \"state_code\": \"07\"}, \"buyer\": {\"name\": \"Balaji & Sons\", \"gstin\": \"36NTGFL0751D1Z8\", \"address\": \"245, Nehru Street, Warangal - 507010\", \"state\": \"Telangana\", \"state_code\": \"36\"}, \"place_of_supply\": \"Telangana (36)\", \"supply_type\": \"inter_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Laptop 14 inch i5\", \"hsn_sac\": \"8471\", \"quantity\": 1.0, \"unit\": \"PCS\", \"rate\": 49060.0, \"taxable_value\": 49060.0, \"gst_rate\": 18.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": 8830.8, \"total\": null}, {\"description\": \"Consulting Services\", \"hsn_sac\": \"998311\", \"quantity\": 12.0, \"unit\": \"HRS\", \"rate\": 3347.0, \"taxable_value\": 40164.0, \"gst_rate\": 18.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": 7229.52, \"total\": null}], \"totals\": {\"taxable_value\": 89224.0, \"cgst\": 0.0, \"sgst\": 0.0, \"igst\": 16060.32, \"round_off\": -0.32, \"grand_total\": 105284.0}}"
+}

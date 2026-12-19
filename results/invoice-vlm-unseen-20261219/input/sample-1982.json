@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_01982",
+  "layout": "thermal",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"INV/26-27/3423\", \"invoice_date\": \"2026-09-16\", \"supplier\": {\"name\": \"Krishna & Sons\", \"gstin\": \"09JMHFG0433Q1Z5\", \"address\": \"229, Market Yard, Noida - 282021\", \"state\": null, \"state_code\": null}, \"buyer\": {\"name\": \"Vinayaka Marketing LLP\", \"gstin\": \"09WKFCW0660R2ZG\", \"address\": null, \"state\": null, \"state_code\": null}, \"place_of_supply\": \"Uttar Pradesh (09)\", \"supply_type\": \"intra_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Basmati Rice 25kg Bag\", \"hsn_sac\": \"1006\", \"quantity\": 1.0, \"unit\": \"BAG\", \"rate\": 2125.57, \"taxable_value\": 2125.57, \"gst_rate\": 5.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": null, \"total\": null}, {\"description\": \"Leather Shoes\", \"hsn_sac\": \"6403\", \"quantity\": 20.0, \"unit\": \"PAIR\", \"rate\": 2216.45, \"taxable_value\": 44329.0, \"gst_rate\": 5.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": null, \"total\": null}], \"totals\": {\"taxable_value\": 46454.57, \"cgst\": 1161.36, \"sgst\": 1161.36, \"igst\": 0.0, \"round_off\": -0.29, \"grand_total\": 48777.0}}"
+}

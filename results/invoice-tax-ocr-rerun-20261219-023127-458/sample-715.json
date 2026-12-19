@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_00715",
+  "layout": "classic",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"202526/02309\", \"invoice_date\": \"2025-07-18\", \"supplier\": {\"name\": \"Sri Corporation\", \"gstin\": \"09CYICM1636Y9ZS\", \"address\": \"216, Industrial Area Phase 2, Noida - 232048\", \"state\": \"Uttar Pradesh\", \"state_code\": \"09\"}, \"buyer\": {\"name\": \"Ganesh Agencies\", \"gstin\": \"33ZDQPN5412G1ZW\", \"address\": \"372, Ring Road, Coimbatore - 609015\", \"state\": \"Tamil Nadu\", \"state_code\": \"33\"}, \"place_of_supply\": \"Tamil Nadu (33)\", \"supply_type\": \"inter_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Plastic Chair\", \"hsn_sac\": \"9401\", \"quantity\": 5.0, \"unit\": \"PCS\", \"rate\": 698.0, \"taxable_value\": 3490.0, \"gst_rate\": 18.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": 628.2, \"total\": null}, {\"description\": \"Annual Maintenance Contract\", \"hsn_sac\": \"998713\", \"quantity\": 2.0, \"unit\": \"NOS\", \"rate\": 12349.49, \"taxable_value\": 24698.98, \"gst_rate\": 18.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": 4445.82, \"total\": null}], \"totals\": {\"taxable_value\": 28188.98, \"cgst\": 0.0, \"sgst\": 0.0, \"igst\": 5074.02, \"round_off\": 0.0, \"grand_total\": 33263.0}}"
+}

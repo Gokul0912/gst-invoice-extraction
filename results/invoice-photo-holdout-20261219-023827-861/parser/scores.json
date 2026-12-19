@@ -1,0 +1,52 @@
+{
+  "totals": {
+    "correct": 3,
+    "wrong": 2,
+    "withheld": 16,
+    "extra": 2,
+    "exact": 0,
+    "invoices": 4
+  },
+  "samples": [
+    {
+      "sample": "sample-1516",
+      "pass": "original",
+      "correct": 0,
+      "wrong": 0,
+      "withheld": 5,
+      "extra": 0,
+      "exact": 0,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1518",
+      "pass": "rectified",
+      "correct": 1,
+      "wrong": 0,
+      "withheld": 7,
+      "extra": 0,
+      "exact": 0,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1527",
+      "pass": "rectified",
+      "correct": 2,
+      "wrong": 2,
+      "withheld": 3,
+      "extra": 2,
+      "exact": 0,
+      "invoices": 1
+    },
+    {
+      "sample": "sample-1543",
+      "pass": "upscaled",
+      "correct": 0,
+      "wrong": 0,
+      "withheld": 1,
+      "extra": 0,
+      "exact": 0,
+      "invoices": 1
+    }
+  ]
+}

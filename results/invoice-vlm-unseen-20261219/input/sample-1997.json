@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_01997",
+  "layout": "handwritten",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"2520\", \"invoice_date\": \"2025-07-11\", \"supplier\": {\"name\": \"Sri Solutions Private Limited\", \"gstin\": \"07QWDCT2865I2ZE\", \"address\": \"147, Ring Road, New Delhi - 110071\", \"state\": \"Delhi\", \"state_code\": \"07\"}, \"buyer\": {\"name\": \"Shree Enterprises\", \"gstin\": \"07WTQFF1275W4ZL\", \"address\": \"274, Station Road, New Delhi - 110016\", \"state\": \"Delhi\", \"state_code\": \"07\"}, \"place_of_supply\": \"Delhi (07)\", \"supply_type\": \"intra_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Hand Sanitizer 500ml\", \"hsn_sac\": \"3808\", \"quantity\": 5.0, \"unit\": \"BTL\", \"rate\": 201.0, \"taxable_value\": 1005.0, \"gst_rate\": 18.0, \"cgst_amount\": 90.45, \"sgst_amount\": 90.45, \"igst_amount\": null, \"total\": null}, {\"description\": \"Ceiling Fan 1200mm\", \"hsn_sac\": \"8414\", \"quantity\": 5.0, \"unit\": \"PCS\", \"rate\": 1725.0, \"taxable_value\": 8625.0, \"gst_rate\": 18.0, \"cgst_amount\": 776.25, \"sgst_amount\": 776.25, \"igst_amount\": null, \"total\": null}], \"totals\": {\"taxable_value\": 9630.0, \"cgst\": 866.7, \"sgst\": 866.7, \"igst\": 0.0, \"round_off\": -0.4, \"grand_total\": 11363.0}}"
+}

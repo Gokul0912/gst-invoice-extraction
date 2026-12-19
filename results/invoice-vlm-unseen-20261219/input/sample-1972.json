@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_01972",
+  "layout": "classic",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"ST-178\", \"invoice_date\": \"2026-04-04\", \"supplier\": {\"name\": \"Ganesh Agencies LLP\", \"gstin\": \"08NZMCE9479F1Z7\", \"address\": \"258, Market Yard, Udaipur - 305056\", \"state\": \"Rajasthan\", \"state_code\": \"08\"}, \"buyer\": {\"name\": \"Sai Enterprises\", \"gstin\": \"36ZPRFQ1111F2ZV\", \"address\": \"101, Market Yard, Hyderabad - 501087\", \"state\": \"Telangana\", \"state_code\": \"36\"}, \"place_of_supply\": \"Telangana (36)\", \"supply_type\": \"inter_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Split AC 1.5 Ton\", \"hsn_sac\": \"8415\", \"quantity\": 3.0, \"unit\": \"PCS\", \"rate\": 31341.0, \"taxable_value\": 94023.0, \"gst_rate\": 18.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": 16924.14, \"total\": null}, {\"description\": \"Cement OPC 53 Grade 50kg\", \"hsn_sac\": \"2523\", \"quantity\": 3.0, \"unit\": \"BAG\", \"rate\": 423.0, \"taxable_value\": 1269.0, \"gst_rate\": 18.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": 228.42, \"total\": null}], \"totals\": {\"taxable_value\": 95292.0, \"cgst\": 0.0, \"sgst\": 0.0, \"igst\": 17152.56, \"round_off\": 0.44, \"grand_total\": 112445.0}}"
+}

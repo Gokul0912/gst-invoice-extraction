@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_01943",
+  "layout": "thermal",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"202627/00044\", \"invoice_date\": \"2026-05-11\", \"supplier\": {\"name\": \"Shree & Sons\", \"gstin\": \"07FIIPV6395Z1ZD\", \"address\": \"402, Gandhi Nagar, New Delhi - 110083\", \"state\": null, \"state_code\": null}, \"buyer\": {\"name\": \"Om Stores Pvt Ltd\", \"gstin\": \"07EDNCG4940V3Z9\", \"address\": null, \"state\": null, \"state_code\": null}, \"place_of_supply\": \"Delhi (07)\", \"supply_type\": \"intra_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Hand Sanitizer 500ml\", \"hsn_sac\": \"3808\", \"quantity\": 2.0, \"unit\": \"BTL\", \"rate\": 193.0, \"taxable_value\": 386.0, \"gst_rate\": 18.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": null, \"total\": null}], \"totals\": {\"taxable_value\": 386.0, \"cgst\": 34.74, \"sgst\": 34.74, \"igst\": 0.0, \"round_off\": -0.48, \"grand_total\": 455.0}}"
+}

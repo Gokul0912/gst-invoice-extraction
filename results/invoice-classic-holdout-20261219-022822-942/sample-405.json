@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_00405",
+  "layout": "classic",
+  "level": "clean",
+  "label": "{\"invoice_number\": \"202526/01715\", \"invoice_date\": \"2025-07-06\", \"supplier\": {\"name\": \"Navkar Traders\", \"gstin\": \"33KFBFF1967M1ZQ\", \"address\": \"51, Station Road, Chennai - 615044\", \"state\": \"Tamil Nadu\", \"state_code\": \"33\"}, \"buyer\": {\"name\": \"Sai Industries Private Limited\", \"gstin\": \"33DLUCT7951D2Z7\", \"address\": \"14, Main Bazaar, Madurai - 620089\", \"state\": \"Tamil Nadu\", \"state_code\": \"33\"}, \"place_of_supply\": \"Tamil Nadu (33)\", \"supply_type\": \"intra_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Plastic Chair\", \"hsn_sac\": \"9401\", \"quantity\": 50.0, \"unit\": \"PCS\", \"rate\": 473.0, \"taxable_value\": 23650.0, \"gst_rate\": 18.0, \"cgst_amount\": 2128.5, \"sgst_amount\": 2128.5, \"igst_amount\": null, \"total\": null}, {\"description\": \"PVC Pipe 4 inch 6m\", \"hsn_sac\": \"3917\", \"quantity\": 3.0, \"unit\": \"PCS\", \"rate\": 549.0, \"taxable_value\": 1647.0, \"gst_rate\": 18.0, \"cgst_amount\": 148.23, \"sgst_amount\": 148.23, \"igst_amount\": null, \"total\": null}], \"totals\": {\"taxable_value\": 25297.0, \"cgst\": 2276.73, \"sgst\": 2276.73, \"igst\": 0.0, \"round_off\": -0.46, \"grand_total\": 29850.0}}"
+}

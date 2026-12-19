@@ -1,0 +1,282 @@
+[
+  {
+    "sample": "sample-100",
+    "level": "scan",
+    "columns": [
+      "description",
+      "hsn",
+      "quantity",
+      "net",
+      "cgst",
+      "sgst"
+    ],
+    "issues": [],
+    "items": [
+      {
+        "y": 443.0,
+        "hsn_sac": "0902",
+        "raw_amounts": {
+          "net": "419.004,190.00",
+          "cgst": "s104.7S",
+          "sgst": "104.75"
+        },
+        "amounts_paise": {
+          "sgst": 10475
+        },
+        "tax_paise": null,
+        "issues": [
+          "unreadable or missing net",
+          "unreadable or missing cgst",
+          "tax withheld: required amounts or headers missing"
+        ]
+      },
+      {
+        "y": 479.0,
+        "hsn_sac": "7214",
+        "raw_amounts": {
+          "net": "72.00432.0018",
+          "cgst": "38.88",
+          "sgst": "38.88"
+        },
+        "amounts_paise": {
+          "cgst": 3888,
+          "sgst": 3888
+        },
+        "tax_paise": null,
+        "issues": [
+          "unreadable or missing net",
+          "tax cannot be checked against taxable amount and rate"
+        ]
+      },
+      {
+        "y": 515.0,
+        "hsn_sac": "998533",
+        "raw_amounts": {
+          "net": "686.0043,372.0018",
+          "cgst": "3,903.4B",
+          "sgst": "3,903.48"
+        },
+        "amounts_paise": {
+          "sgst": 390348
+        },
+        "tax_paise": null,
+        "issues": [
+          "unreadable or missing net",
+          "unreadable or missing cgst",
+          "tax withheld: required amounts or headers missing"
+        ]
+      },
+      {
+        "y": 551.0,
+        "hsn_sac": "9608",
+        "raw_amounts": {
+          "net": "263.0013,150.0018",
+          "cgst": "1,183.50",
+          "sgst": "1,183.50"
+        },
+        "amounts_paise": {
+          "cgst": 118350,
+          "sgst": 118350
+        },
+        "tax_paise": null,
+        "issues": [
+          "unreadable or missing net",
+          "tax cannot be checked against taxable amount and rate"
+        ]
+      }
+    ],
+    "expected": [
+      [
+        "0902",
+        20950
+      ],
+      [
+        "7214",
+        7776
+      ],
+      [
+        "998533",
+        780696
+      ],
+      [
+        "9608",
+        236700
+      ]
+    ],
+    "exact": false
+  },
+  {
+    "sample": "sample-102",
+    "level": "clean",
+    "columns": [
+      "description",
+      "hsn",
+      "quantity",
+      "unit_price",
+      "gst_rate",
+      "cgst",
+      "sgst"
+    ],
+    "issues": [],
+    "items": [
+      {
+        "y": 443.0,
+        "hsn_sac": "998713",
+        "raw_amounts": {
+          "unit_price": "9,106.00",
+          "cgst": "2,458.62",
+          "sgst": "2,458.62"
+        },
+        "amounts_paise": {
+          "unit_price": 910600,
+          "cgst": 245862,
+          "sgst": 245862
+        },
+        "tax_paise": null,
+        "issues": [
+          "tax cannot be checked against taxable amount and rate"
+        ]
+      }
+    ],
+    "expected": [
+      [
+        "998713",
+        491724
+      ],
+      [
+        "9401",
+        32994
+      ]
+    ],
+    "exact": false
+  },
+  {
+    "sample": "sample-103",
+    "level": "scan",
+    "columns": [
+      "hsn"
+    ],
+    "issues": [
+      "undetected column: cgst",
+      "undetected column: sgst"
+    ],
+    "items": [
+      {
+        "y": 434.5,
+        "hsn_sac": "Basmati",
+        "raw_amounts": {},
+        "amounts_paise": {},
+        "tax_paise": null,
+        "issues": [
+          "unreadable or missing HSN/SAC: Basmati",
+          "tax withheld: required amounts or headers missing"
+        ]
+      },
+      {
+        "y": 461.0,
+        "hsn_sac": "1BAG",
+        "raw_amounts": {},
+        "amounts_paise": {},
+        "tax_paise": null,
+        "issues": [
+          "unreadable or missing HSN/SAC: 1BAG",
+          "tax withheld: required amounts or headers missing"
+        ]
+      },
+      {
+        "y": 487.0,
+        "hsn_sac": "HSN",
+        "raw_amounts": {},
+        "amounts_paise": {},
+        "tax_paise": null,
+        "issues": [
+          "unreadable or missing HSN/SAC: HSN",
+          "tax withheld: required amounts or headers missing"
+        ]
+      }
+    ],
+    "expected": [
+      [
+        "9403",
+        0
+      ],
+      [
+        "1006",
+        0
+      ]
+    ],
+    "exact": false
+  },
+  {
+    "sample": "sample-104",
+    "level": "photo",
+    "columns": [],
+    "issues": [
+      "no HSN/SAC table header"
+    ],
+    "items": [],
+    "expected": [
+      [
+        "4819",
+        0
+      ]
+    ],
+    "exact": false
+  },
+  {
+    "sample": "sample-115",
+    "level": "photo",
+    "columns": [],
+    "issues": [
+      "no HSN/SAC table header"
+    ],
+    "items": [],
+    "expected": [
+      [
+        "1006",
+        180900
+      ],
+      [
+        "8544",
+        36396
+      ],
+      [
+        "9608",
+        31102
+      ]
+    ],
+    "exact": false
+  },
+  {
+    "sample": "sample-144",
+    "level": "clean",
+    "columns": [
+      "hsn"
+    ],
+    "issues": [
+      "undetected column: cgst",
+      "undetected column: sgst",
+      "no line-item rows detected"
+    ],
+    "items": [],
+    "expected": [
+      [
+        "8471",
+        0
+      ],
+      [
+        "4819",
+        0
+      ],
+      [
+        "0713",
+        0
+      ],
+      [
+        "9403",
+        0
+      ]
+    ],
+    "exact": false
+  }
+]

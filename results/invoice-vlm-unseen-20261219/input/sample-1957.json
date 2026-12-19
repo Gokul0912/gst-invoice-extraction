@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_01957",
+  "layout": "minimal",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"2121\", \"invoice_date\": \"2026-05-12\", \"supplier\": {\"name\": \"Om & Sons\", \"gstin\": \"07TKAPZ7203Z1ZI\", \"address\": \"33, Station Road, New Delhi - 110082\", \"state\": \"Delhi\", \"state_code\": \"07\"}, \"buyer\": {\"name\": \"Sai Stores\", \"gstin\": \"07NUCCE2078Y9Z1\", \"address\": \"83, APMC Yard, New Delhi - 110020\", \"state\": \"Delhi\", \"state_code\": \"07\"}, \"place_of_supply\": \"Delhi (07)\", \"supply_type\": \"intra_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Copper Wire 1.5 sq mm 90m\", \"hsn_sac\": \"8544\", \"quantity\": 1.0, \"unit\": \"COIL\", \"rate\": 1577.0, \"taxable_value\": 1577.0, \"gst_rate\": 18.0, \"cgst_amount\": 141.93, \"sgst_amount\": 141.93, \"igst_amount\": null, \"total\": null}, {\"description\": \"Annual Maintenance Contract\", \"hsn_sac\": \"998713\", \"quantity\": 1.0, \"unit\": \"NOS\", \"rate\": 22554.0, \"taxable_value\": 22554.0, \"gst_rate\": 18.0, \"cgst_amount\": 2029.86, \"sgst_amount\": 2029.86, \"igst_amount\": null, \"total\": null}], \"totals\": {\"taxable_value\": 24131.0, \"cgst\": 2171.79, \"sgst\": 2171.79, \"igst\": 0.0, \"round_off\": 0.42, \"grand_total\": 28475.0}}"
+}

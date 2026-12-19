@@ -1,0 +1,22 @@
+[
+  {
+    "sample": "sample-1752",
+    "rotation_degrees": 6.0,
+    "image": "sample-1752.enhanced.png"
+  },
+  {
+    "sample": "sample-1758",
+    "rotation_degrees": -2.5,
+    "image": "sample-1758.enhanced.png"
+  },
+  {
+    "sample": "sample-1759",
+    "rotation_degrees": -1.0,
+    "image": "sample-1759.enhanced.png"
+  },
+  {
+    "sample": "sample-1770",
+    "rotation_degrees": -2.0,
+    "image": "sample-1770.enhanced.png"
+  }
+]

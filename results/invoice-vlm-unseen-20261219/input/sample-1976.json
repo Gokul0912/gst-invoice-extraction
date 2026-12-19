@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_01976",
+  "layout": "classic",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"TI-2694\", \"invoice_date\": \"2026-06-15\", \"supplier\": {\"name\": \"Kaveri Solutions\", \"gstin\": \"07FJNFC3586Z1ZF\", \"address\": \"382, APMC Yard, New Delhi - 110016\", \"state\": \"Delhi\", \"state_code\": \"07\"}, \"buyer\": {\"name\": \"Shree Stores\", \"gstin\": \"07HFLPI4315Y2ZD\", \"address\": \"133, MG Road, New Delhi - 110066\", \"state\": \"Delhi\", \"state_code\": \"07\"}, \"place_of_supply\": \"Delhi (07)\", \"supply_type\": \"intra_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Laptop 14 inch i5\", \"hsn_sac\": \"8471\", \"quantity\": 1.0, \"unit\": \"PCS\", \"rate\": 55163.91, \"taxable_value\": 55163.91, \"gst_rate\": 18.0, \"cgst_amount\": 4964.75, \"sgst_amount\": 4964.75, \"igst_amount\": null, \"total\": null}], \"totals\": {\"taxable_value\": 55163.91, \"cgst\": 4964.75, \"sgst\": 4964.75, \"igst\": 0.0, \"round_off\": -0.41, \"grand_total\": 65093.0}}"
+}

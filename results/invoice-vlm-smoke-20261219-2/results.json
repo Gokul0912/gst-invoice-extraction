@@ -1,0 +1,206 @@
+[
+  {
+    "sample": "sample-1879",
+    "level": "photo",
+    "image": "gst-invoice-extraction/results/invoice-cell-holdout-20261219-024432-287\\sample-1879.jpg",
+    "ocr_pass": "vlm",
+    "seconds": 2.8,
+    "raw_output": "{\"line_items\": [{\"hsn_sac\": \"1006\", \"taxable_value\": \"2320.58\", \"gst_rate\": \"5\", \"cgst\": \"116.03\", \"sgst\": null, \"igst\": null}, {\"hsn_sac\": \"9401\", \"taxable_value\": \"3980.00\", \"gst_rate\": \"18\", \"cgst\": null, \"sgst\": null, \"igst\": \"716.40\"}]}",
+    "items": [
+      {
+        "hsn_sac": "1006",
+        "tax_paise": 11603,
+        "raw": {
+          "hsn_sac": "1006",
+          "taxable_value": "2320.58",
+          "gst_rate": "5",
+          "cgst": "116.03",
+          "sgst": null,
+          "igst": null
+        },
+        "issues": []
+      },
+      {
+        "hsn_sac": "9401",
+        "tax_paise": 71640,
+        "raw": {
+          "hsn_sac": "9401",
+          "taxable_value": "3980.00",
+          "gst_rate": "18",
+          "cgst": null,
+          "sgst": null,
+          "igst": "716.40"
+        },
+        "issues": []
+      }
+    ],
+    "expected": [
+      [
+        "1006",
+        11603
+      ],
+      [
+        "9401",
+        71640
+      ]
+    ],
+    "exact": true
+  },
+  {
+    "sample": "sample-1880",
+    "level": "photo",
+    "image": "gst-invoice-extraction/results/invoice-cell-holdout-20261219-024432-287\\sample-1880.jpg",
+    "ocr_pass": "vlm",
+    "seconds": 5.2,
+    "raw_output": "{\"line_items\": [{\"hsn_sac\": \"1006\", \"taxable_value\": \"1816.39\", \"gst_rate\": \"5\", \"cgst\": \"45.41\", \"sgst\": \"45.41\"}, {\"hsn_sac\": \"2523\", \"taxable_value\": \"1720.00\", \"gst_rate\": \"28\", \"cgst\": \"240.80\", \"sgst\": \"240.80\"}, {\"hsn_sac\": \"4802\", \"taxable_value\": \"268.00\", \"gst_rate\": \"12\", \"cgst\": \"16.08\", \"sgst\": \"16.08\"}]}",
+    "items": [
+      {
+        "hsn_sac": "1006",
+        "tax_paise": 9082,
+        "raw": {
+          "hsn_sac": "1006",
+          "taxable_value": "1816.39",
+          "gst_rate": "5",
+          "cgst": "45.41",
+          "sgst": "45.41"
+        },
+        "issues": []
+      },
+      {
+        "hsn_sac": "2523",
+        "tax_paise": 48160,
+        "raw": {
+          "hsn_sac": "2523",
+          "taxable_value": "1720.00",
+          "gst_rate": "28",
+          "cgst": "240.80",
+          "sgst": "240.80"
+        },
+        "issues": []
+      },
+      {
+        "hsn_sac": "4802",
+        "tax_paise": 3216,
+        "raw": {
+          "hsn_sac": "4802",
+          "taxable_value": "268.00",
+          "gst_rate": "12",
+          "cgst": "16.08",
+          "sgst": "16.08"
+        },
+        "issues": []
+      }
+    ],
+    "expected": [
+      [
+        "1006",
+        9082
+      ],
+      [
+        "2523",
+        48160
+      ],
+      [
+        "4802",
+        3216
+      ]
+    ],
+    "exact": true
+  },
+  {
+    "sample": "sample-1885",
+    "level": "photo",
+    "image": "gst-invoice-extraction/results/invoice-cell-holdout-20261219-024432-287\\sample-1885.jpg",
+    "ocr_pass": "vlm",
+    "seconds": 4.3,
+    "raw_output": "{\"line_items\": [{\"hsn_sac\": \"8544\", \"taxable_value\": \"2086.00\", \"gst_rate\": \"18\", \"cgst\": \"375.48\", \"sgst\": null, \"igst\": \"375.48\"}]}",
+    "items": [
+      {
+        "hsn_sac": "8544",
+        "tax_paise": null,
+        "raw": {
+          "hsn_sac": "8544",
+          "taxable_value": "2086.00",
+          "gst_rate": "18",
+          "cgst": "375.48",
+          "sgst": null,
+          "igst": "375.48"
+        },
+        "issues": [
+          "tax columns ambiguous"
+        ]
+      }
+    ],
+    "expected": [
+      [
+        "8544",
+        37548
+      ]
+    ],
+    "exact": false
+  },
+  {
+    "sample": "sample-1894",
+    "level": "photo",
+    "image": "gst-invoice-extraction/results/invoice-cell-holdout-20261219-024432-287\\sample-1894.jpg",
+    "ocr_pass": "vlm",
+    "seconds": 6.4,
+    "raw_output": "{\"line_items\": [{\"hsn_sac\": \"2523\", \"taxable_value\": \"41526.00\", \"gst_rate\": \"28\", \"cgst\": \"5813.64\", \"sgst\": \"5813.64\", \"igst\": null}, {\"hsn_sac\": \"998533\", \"taxable_value\": \"27637.00\", \"gst_rate\": \"18\", \"cgst\": \"2487.33\", \"sgst\": \"2487.33\", \"igst\": null}, {\"hsn_sac\": \"4802\", \"taxable_value\": \"5260.00\", \"gst_rate\": \"12\", \"cgst\": \"315.60\", \"sgst\": \"315.60\", \"igst\": null}]}",
+    "items": [
+      {
+        "hsn_sac": "2523",
+        "tax_paise": 1162728,
+        "raw": {
+          "hsn_sac": "2523",
+          "taxable_value": "41526.00",
+          "gst_rate": "28",
+          "cgst": "5813.64",
+          "sgst": "5813.64",
+          "igst": null
+        },
+        "issues": []
+      },
+      {
+        "hsn_sac": "998533",
+        "tax_paise": 497466,
+        "raw": {
+          "hsn_sac": "998533",
+          "taxable_value": "27637.00",
+          "gst_rate": "18",
+          "cgst": "2487.33",
+          "sgst": "2487.33",
+          "igst": null
+        },
+        "issues": []
+      },
+      {
+        "hsn_sac": "4802",
+        "tax_paise": 63120,
+        "raw": {
+          "hsn_sac": "4802",
+          "taxable_value": "5260.00",
+          "gst_rate": "12",
+          "cgst": "315.60",
+          "sgst": "315.60",
+          "igst": null
+        },
+        "issues": []
+      }
+    ],
+    "expected": [
+      [
+        "2523",
+        1162728
+      ],
+      [
+        "998533",
+        497466
+      ],
+      [
+        "4802",
+        63120
+      ]
+    ],
+    "exact": true
+  }
+]

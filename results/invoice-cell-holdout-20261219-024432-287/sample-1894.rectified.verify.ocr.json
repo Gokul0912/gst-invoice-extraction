@@ -1,0 +1,701 @@
+﻿{
+    "engine":  "Windows OCR",
+    "language":  "en-US",
+    "lines":  [
+                  {
+                      "text":  "VINAYAKA CORPORATION",
+                      "words":  [
+                                    {
+                                        "text":  "VINAYAKA",
+                                        "x":  52,
+                                        "y":  60,
+                                        "width":  120,
+                                        "height":  16
+                                    },
+                                    {
+                                        "text":  "CORPORATION",
+                                        "x":  186,
+                                        "y":  60,
+                                        "width":  162,
+                                        "height":  16
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "260. Nehru Street. Yangaluru 583079",
+                      "words":  [
+                                    {
+                                        "text":  "260.",
+                                        "x":  54,
+                                        "y":  91,
+                                        "width":  34,
+                                        "height":  13
+                                    },
+                                    {
+                                        "text":  "Nehru",
+                                        "x":  101,
+                                        "y":  92,
+                                        "width":  47,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "Street.",
+                                        "x":  159,
+                                        "y":  92,
+                                        "width":  62,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "Yangaluru",
+                                        "x":  235,
+                                        "y":  91,
+                                        "width":  85,
+                                        "height":  14
+                                    },
+                                    {
+                                        "text":  "583079",
+                                        "x":  351,
+                                        "y":  90,
+                                        "width":  55,
+                                        "height":  12
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "2\u0027ZZQEPIS8SZ2ZB",
+                      "words":  [
+                                    {
+                                        "text":  "2\u0027ZZQEPIS8SZ2ZB",
+                                        "x":  120,
+                                        "y":  110,
+                                        "width":  143,
+                                        "height":  14
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "State: Karnataka, Code: 29",
+                      "words":  [
+                                    {
+                                        "text":  "State:",
+                                        "x":  54,
+                                        "y":  131,
+                                        "width":  54,
+                                        "height":  10
+                                    },
+                                    {
+                                        "text":  "Karnataka,",
+                                        "x":  121,
+                                        "y":  130,
+                                        "width":  91,
+                                        "height":  13
+                                    },
+                                    {
+                                        "text":  "Code:",
+                                        "x":  225,
+                                        "y":  131,
+                                        "width":  45,
+                                        "height":  10
+                                    },
+                                    {
+                                        "text":  "29",
+                                        "x":  284,
+                                        "y":  129,
+                                        "width":  17,
+                                        "height":  12
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "Marketing",
+                      "words":  [
+                                    {
+                                        "text":  "Marketing",
+                                        "x":  81,
+                                        "y":  197,
+                                        "width":  87,
+                                        "height":  14
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "201. APMC yard. Belagavi",
+                      "words":  [
+                                    {
+                                        "text":  "201.",
+                                        "x":  54,
+                                        "y":  218,
+                                        "width":  34,
+                                        "height":  12
+                                    },
+                                    {
+                                        "text":  "APMC",
+                                        "x":  101,
+                                        "y":  218,
+                                        "width":  38,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "yard.",
+                                        "x":  149,
+                                        "y":  218,
+                                        "width":  44,
+                                        "height":  12
+                                    },
+                                    {
+                                        "text":  "Belagavi",
+                                        "x":  207,
+                                        "y":  217,
+                                        "width":  74,
+                                        "height":  15
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "570004",
+                      "words":  [
+                                    {
+                                        "text":  "570004",
+                                        "x":  312,
+                                        "y":  217,
+                                        "width":  56,
+                                        "height":  12
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "GSTIN:",
+                      "words":  [
+                                    {
+                                        "text":  "GSTIN:",
+                                        "x":  53,
+                                        "y":  239,
+                                        "width":  55,
+                                        "height":  11
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "State: Karnataka, Code; 29",
+                      "words":  [
+                                    {
+                                        "text":  "State:",
+                                        "x":  54,
+                                        "y":  260,
+                                        "width":  54,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "Karnataka,",
+                                        "x":  121,
+                                        "y":  259,
+                                        "width":  91,
+                                        "height":  13
+                                    },
+                                    {
+                                        "text":  "Code;",
+                                        "x":  226,
+                                        "y":  260,
+                                        "width":  44,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "29",
+                                        "x":  284,
+                                        "y":  259,
+                                        "width":  17,
+                                        "height":  12
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "OFC 53",
+                      "words":  [
+                                    {
+                                        "text":  "OFC",
+                                        "x":  143,
+                                        "y":  327,
+                                        "width":  24,
+                                        "height":  10
+                                    },
+                                    {
+                                        "text":  "53",
+                                        "x":  177,
+                                        "y":  326,
+                                        "width":  14,
+                                        "height":  11
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "SOkg",
+                      "words":  [
+                                    {
+                                        "text":  "SOkg",
+                                        "x":  87,
+                                        "y":  344,
+                                        "width":  31,
+                                        "height":  12
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "A\u0027 copier Paper \u0027S OSY",
+                      "words":  [
+                                    {
+                                        "text":  "A\u0027",
+                                        "x":  86,
+                                        "y":  397,
+                                        "width":  15,
+                                        "height":  10
+                                    },
+                                    {
+                                        "text":  "copier",
+                                        "x":  111,
+                                        "y":  398,
+                                        "width":  47,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "Paper",
+                                        "x":  168,
+                                        "y":  397,
+                                        "width":  39,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "\u0027S",
+                                        "x":  217,
+                                        "y":  396,
+                                        "width":  14,
+                                        "height":  10
+                                    },
+                                    {
+                                        "text":  "OSY",
+                                        "x":  241,
+                                        "y":  397,
+                                        "width":  24,
+                                        "height":  9
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "TAX",
+                      "words":  [
+                                    {
+                                        "text":  "TAX",
+                                        "x":  701,
+                                        "y":  59,
+                                        "width":  44,
+                                        "height":  17
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "INVOICE",
+                      "words":  [
+                                    {
+                                        "text":  "INVOICE",
+                                        "x":  761,
+                                        "y":  59,
+                                        "width":  102,
+                                        "height":  17
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "oase",
+                      "words":  [
+                                    {
+                                        "text":  "oase",
+                                        "x":  406,
+                                        "y":  300,
+                                        "width":  33,
+                                        "height":  10
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "invoie•",
+                      "words":  [
+                                    {
+                                        "text":  "invoie•",
+                                        "x":  562,
+                                        "y":  198,
+                                        "width":  66,
+                                        "height":  11
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "ot Supply:",
+                      "words":  [
+                                    {
+                                        "text":  "ot",
+                                        "x":  618,
+                                        "y":  220,
+                                        "width":  19,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "Supply:",
+                                        "x":  648,
+                                        "y":  220,
+                                        "width":  63,
+                                        "height":  14
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "41. s:e.n",
+                      "words":  [
+                                    {
+                                        "text":  "41.",
+                                        "x":  571,
+                                        "y":  326,
+                                        "width":  21,
+                                        "height":  12
+                                    },
+                                    {
+                                        "text":  "s:e.n",
+                                        "x":  595,
+                                        "y":  326,
+                                        "width":  47,
+                                        "height":  10
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "taxable",
+                      "words":  [
+                                    {
+                                        "text":  "taxable",
+                                        "x":  586,
+                                        "y":  435,
+                                        "width":  67,
+                                        "height":  12
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "CGS\u0027",
+                      "words":  [
+                                    {
+                                        "text":  "CGS\u0027",
+                                        "x":  586,
+                                        "y":  460,
+                                        "width":  38,
+                                        "height":  11
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "SGSt",
+                      "words":  [
+                                    {
+                                        "text":  "SGSt",
+                                        "x":  587,
+                                        "y":  483,
+                                        "width":  37,
+                                        "height":  12
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "Round",
+                      "words":  [
+                                    {
+                                        "text":  "Round",
+                                        "x":  587,
+                                        "y":  507,
+                                        "width":  47,
+                                        "height":  12
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "Grand",
+                      "words":  [
+                                    {
+                                        "text":  "Grand",
+                                        "x":  586,
+                                        "y":  531,
+                                        "width":  49,
+                                        "height":  11
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "04/06/2025",
+                      "words":  [
+                                    {
+                                        "text":  "04/06/2025",
+                                        "x":  727,
+                                        "y":  197,
+                                        "width":  94,
+                                        "height":  12
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "X•rnataka (29)",
+                      "words":  [
+                                    {
+                                        "text":  "X•rnataka",
+                                        "x":  726,
+                                        "y":  220,
+                                        "width":  85,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "(29)",
+                                        "x":  825,
+                                        "y":  220,
+                                        "width":  31,
+                                        "height":  13
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "NO",
+                      "words":  [
+                                    {
+                                        "text":  "NO",
+                                        "x":  726,
+                                        "y":  243,
+                                        "width":  19,
+                                        "height":  11
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "74. 423.00",
+                      "words":  [
+                                    {
+                                        "text":  "74.",
+                                        "x":  772,
+                                        "y":  435,
+                                        "width":  24,
+                                        "height":  13
+                                    },
+                                    {
+                                        "text":  "423.00",
+                                        "x":  801,
+                                        "y":  435,
+                                        "width":  55,
+                                        "height":  12
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "8.616.5\u0027",
+                      "words":  [
+                                    {
+                                        "text":  "8.616.5\u0027",
+                                        "x":  782,
+                                        "y":  482,
+                                        "width":  74,
+                                        "height":  14
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "656.00",
+                      "words":  [
+                                    {
+                                        "text":  "656.00",
+                                        "x":  801,
+                                        "y":  530,
+                                        "width":  56,
+                                        "height":  12
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "Amount In word\u0027: Rupee\u0027 Ninety One Thou\u0027and Six Hundred Fifty",
+                      "words":  [
+                                    {
+                                        "text":  "Amount",
+                                        "x":  53,
+                                        "y":  563,
+                                        "width":  57,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "In",
+                                        "x":  121,
+                                        "y":  563,
+                                        "width":  18,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "word\u0027:",
+                                        "x":  149,
+                                        "y":  562,
+                                        "width":  55,
+                                        "height":  12
+                                    },
+                                    {
+                                        "text":  "Rupee\u0027",
+                                        "x":  216,
+                                        "y":  563,
+                                        "width":  56,
+                                        "height":  14
+                                    },
+                                    {
+                                        "text":  "Ninety",
+                                        "x":  283,
+                                        "y":  563,
+                                        "width":  57,
+                                        "height":  14
+                                    },
+                                    {
+                                        "text":  "One",
+                                        "x":  350,
+                                        "y":  563,
+                                        "width":  28,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "Thou\u0027and",
+                                        "x":  389,
+                                        "y":  562,
+                                        "width":  76,
+                                        "height":  12
+                                    },
+                                    {
+                                        "text":  "Six",
+                                        "x":  475,
+                                        "y":  563,
+                                        "width":  28,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "Hundred",
+                                        "x":  513,
+                                        "y":  562,
+                                        "width":  67,
+                                        "height":  11
+                                    },
+                                    {
+                                        "text":  "Fifty",
+                                        "x":  590,
+                                        "y":  562,
+                                        "width":  47,
+                                        "height":  15
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "onw",
+                      "words":  [
+                                    {
+                                        "text":  "onw",
+                                        "x":  685,
+                                        "y":  562,
+                                        "width":  38,
+                                        "height":  14
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "g. that the actual Ot Vinayaka Corporation",
+                      "words":  [
+                                    {
+                                        "text":  "g.",
+                                        "x":  159,
+                                        "y":  1153,
+                                        "width":  15,
+                                        "height":  9
+                                    },
+                                    {
+                                        "text":  "that",
+                                        "x":  249,
+                                        "y":  1153,
+                                        "width":  31,
+                                        "height":  10
+                                    },
+                                    {
+                                        "text":  "the",
+                                        "x":  444,
+                                        "y":  1153,
+                                        "width":  22,
+                                        "height":  9
+                                    },
+                                    {
+                                        "text":  "actual",
+                                        "x":  475,
+                                        "y":  1152,
+                                        "width":  47,
+                                        "height":  10
+                                    },
+                                    {
+                                        "text":  "Ot",
+                                        "x":  581,
+                                        "y":  1152,
+                                        "width":  15,
+                                        "height":  10
+                                    },
+                                    {
+                                        "text":  "Vinayaka",
+                                        "x":  672,
+                                        "y":  1153,
+                                        "width":  77,
+                                        "height":  14
+                                    },
+                                    {
+                                        "text":  "Corporation",
+                                        "x":  758,
+                                        "y":  1153,
+                                        "width":  107,
+                                        "height":  14
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "se.cr:b.d and that eorr•ct.",
+                      "words":  [
+                                    {
+                                        "text":  "se.cr:b.d",
+                                        "x":  176,
+                                        "y":  1171,
+                                        "width":  72,
+                                        "height":  10
+                                    },
+                                    {
+                                        "text":  "and",
+                                        "x":  257,
+                                        "y":  1171,
+                                        "width":  23,
+                                        "height":  10
+                                    },
+                                    {
+                                        "text":  "that",
+                                        "x":  289,
+                                        "y":  1172,
+                                        "width":  31,
+                                        "height":  8
+                                    },
+                                    {
+                                        "text":  "eorr•ct.",
+                                        "x":  565,
+                                        "y":  1171,
+                                        "width":  61,
+                                        "height":  9
+                                    }
+                                ]
+                  },
+                  {
+                      "text":  "S\"gnato:•,•",
+                      "words":  [
+                                    {
+                                        "text":  "S\"gnato:•,•",
+                                        "x":  779,
+                                        "y":  1228,
+                                        "width":  85,
+                                        "height":  14
+                                    }
+                                ]
+                  }
+              ]
+}

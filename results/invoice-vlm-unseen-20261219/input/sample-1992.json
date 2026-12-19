@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_01992",
+  "layout": "minimal",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"ST-665\", \"invoice_date\": \"2025-09-23\", \"supplier\": {\"name\": \"Bharat Suppliers\", \"gstin\": \"32ZLJFD1949T4ZF\", \"address\": \"18, Nehru Street, Thiruvananthapuram - 673028\", \"state\": \"Kerala\", \"state_code\": \"32\"}, \"buyer\": {\"name\": \"Bharat Corporation Pvt Ltd\", \"gstin\": \"32XVPCN8911X1ZI\", \"address\": \"136, Market Yard, Kochi - 687091\", \"state\": \"Kerala\", \"state_code\": \"32\"}, \"place_of_supply\": \"Kerala (32)\", \"supply_type\": \"intra_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Hand Sanitizer 500ml\", \"hsn_sac\": \"3808\", \"quantity\": 100.0, \"unit\": \"BTL\", \"rate\": 190.0, \"taxable_value\": 19000.0, \"gst_rate\": 18.0, \"cgst_amount\": 1710.0, \"sgst_amount\": 1710.0, \"igst_amount\": null, \"total\": null}], \"totals\": {\"taxable_value\": 19000.0, \"cgst\": 1710.0, \"sgst\": 1710.0, \"igst\": 0.0, \"round_off\": 0.0, \"grand_total\": 22420.0}}"
+}

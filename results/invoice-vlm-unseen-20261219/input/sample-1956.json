@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_01956",
+  "layout": "minimal",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"3130\", \"invoice_date\": \"2025-05-28\", \"supplier\": {\"name\": \"Balaji Industries Private Limited\", \"gstin\": \"29LYECY8642O1ZP\", \"address\": \"394, Gandhi Nagar, Mangaluru - 563018\", \"state\": \"Karnataka\", \"state_code\": \"29\"}, \"buyer\": {\"name\": \"Om Corporation\", \"gstin\": \"29UHUCV6761E2ZM\", \"address\": \"413, Nehru Street, Bengaluru - 562078\", \"state\": \"Karnataka\", \"state_code\": \"29\"}, \"place_of_supply\": \"Karnataka (29)\", \"supply_type\": \"intra_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Copper Wire 1.5 sq mm 90m\", \"hsn_sac\": \"8544\", \"quantity\": 1.0, \"unit\": \"COIL\", \"rate\": 1923.0, \"taxable_value\": 1923.0, \"gst_rate\": 18.0, \"cgst_amount\": 173.07, \"sgst_amount\": 173.07, \"igst_amount\": null, \"total\": null}, {\"description\": \"Masala Tea 1kg\", \"hsn_sac\": \"0902\", \"quantity\": 100.0, \"unit\": \"PKT\", \"rate\": 491.7, \"taxable_value\": 49170.0, \"gst_rate\": 5.0, \"cgst_amount\": 1229.25, \"sgst_amount\": 1229.25, \"igst_amount\": null, \"total\": null}], \"totals\": {\"taxable_value\": 51093.0, \"cgst\": 1402.32, \"sgst\": 1402.32, \"igst\": 0.0, \"round_off\": 0.36, \"grand_total\": 53898.0}}"
+}

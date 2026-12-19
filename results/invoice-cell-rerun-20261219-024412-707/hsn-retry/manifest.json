@@ -1,0 +1,72 @@
+[
+  {
+    "file": "sample-1518.rectified.5.png",
+    "box": [
+      237,
+      265,
+      280,
+      287
+    ],
+    "hsn": "3808"
+  },
+  {
+    "file": "sample-1527.rapid.0.png",
+    "box": [
+      330,
+      398,
+      373,
+      421
+    ],
+    "hsn": "1006"
+  },
+  {
+    "file": "sample-1527.rapid.2.png",
+    "box": [
+      329,
+      445,
+      377,
+      471
+    ],
+    "hsn": "0902"
+  },
+  {
+    "file": "sample-1527.rectified.0.png",
+    "box": [
+      260,
+      149,
+      302,
+      171
+    ],
+    "hsn": "1006"
+  },
+  {
+    "file": "sample-1527.rectified.2.png",
+    "box": [
+      258,
+      199,
+      302,
+      222
+    ],
+    "hsn": "0902"
+  },
+  {
+    "file": "sample-1759.rectified.3.png",
+    "box": [
+      251,
+      227,
+      292,
+      251
+    ],
+    "hsn": "8544"
+  },
+  {
+    "file": "sample-1759.rectified.4.png",
+    "box": [
+      251,
+      253,
+      291,
+      277
+    ],
+    "hsn": "9608"
+  }
+]

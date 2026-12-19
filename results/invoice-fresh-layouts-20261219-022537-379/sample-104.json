@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_00104",
+  "layout": "thermal",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"202627/00221\", \"invoice_date\": \"2026-05-26\", \"supplier\": {\"name\": \"Sri Traders\", \"gstin\": \"09MGIFX6307R4ZJ\", \"address\": \"213, Gandhi Nagar, Noida - 260073\", \"state\": null, \"state_code\": null}, \"buyer\": {\"name\": \"Lakshmi & Sons\", \"gstin\": null, \"address\": null, \"state\": null, \"state_code\": null}, \"place_of_supply\": \"Uttar Pradesh (09)\", \"supply_type\": \"intra_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Corrugated Carton Box\", \"hsn_sac\": \"4819\", \"quantity\": 100.0, \"unit\": \"PCS\", \"rate\": 39.0, \"taxable_value\": 3900.0, \"gst_rate\": 5.0, \"cgst_amount\": null, \"sgst_amount\": null, \"igst_amount\": null, \"total\": null}], \"totals\": {\"taxable_value\": 3900.0, \"cgst\": 97.5, \"sgst\": 97.5, \"igst\": 0.0, \"round_off\": 0.0, \"grand_total\": 4095.0}}"
+}

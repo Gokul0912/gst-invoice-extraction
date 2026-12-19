@@ -1,0 +1,6 @@
+{
+  "id": "syn_0_01895",
+  "layout": "classic",
+  "level": "photo",
+  "label": "{\"invoice_number\": \"INV/25-26/0626\", \"invoice_date\": \"2026-03-19\", \"supplier\": {\"name\": \"Vinayaka Traders\", \"gstin\": \"19IBMFL6579O1ZV\", \"address\": \"374, Industrial Area Phase 2, Kolkata - 738019\", \"state\": \"West Bengal\", \"state_code\": \"19\"}, \"buyer\": {\"name\": \"Ganesh Marketing Pvt Ltd\", \"gstin\": \"19SGRCZ1674O1ZC\", \"address\": \"123, Ring Road, Howrah - 729051\", \"state\": \"West Bengal\", \"state_code\": \"19\"}, \"place_of_supply\": \"West Bengal (19)\", \"supply_type\": \"intra_state\", \"reverse_charge\": false, \"line_items\": [{\"description\": \"Consulting Services\", \"hsn_sac\": \"998311\", \"quantity\": 12.0, \"unit\": \"HRS\", \"rate\": 1659.0, \"taxable_value\": 19908.0, \"gst_rate\": 18.0, \"cgst_amount\": 1791.72, \"sgst_amount\": 1791.72, \"igst_amount\": null, \"total\": null}, {\"description\": \"TMT Steel Bar 12mm\", \"hsn_sac\": \"7214\", \"quantity\": 100.0, \"unit\": \"KG\", \"rate\": 63.0, \"taxable_value\": 6300.0, \"gst_rate\": 18.0, \"cgst_amount\": 567.0, \"sgst_amount\": 567.0, \"igst_amount\": null, \"total\": null}], \"totals\": {\"taxable_value\": 26208.0, \"cgst\": 2358.72, \"sgst\": 2358.72, \"igst\": 0.0, \"round_off\": -0.44, \"grand_total\": 30925.0}}"
+}
