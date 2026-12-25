@@ -4,7 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "gst-invoice-extraction"
-version = "0.1.0"
+version = "0.1.1"
+authors = [{name = "Gokul K"}]
+classifiers = [
+    "Programming Language :: Python :: 3 :: Only",
+    "Operating System :: OS Independent",
+    "Topic :: Office/Business :: Financial :: Accounting",
+]
 requires-python = ">=3.10"
 description = "Check Indian GST line items from extracted invoice JSON offline"
 readme = "README.md"
@@ -18,4 +24,3 @@ gst-check = "gst_check:main"
 
 [tool.setuptools]
 py-modules = ["gst_check", "vlm_extract"]
-
