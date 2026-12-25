@@ -11,7 +11,7 @@ import json
 import re
 import time
 import urllib.request
-from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
+from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 
 PROMPT = """This is an Indian GST tax invoice. Read the line-item table.
@@ -25,61 +25,115 @@ Do not include totals rows."""
 
 # A per-line tax amount column must be printed for line tax to be trusted. "GST %" or
 # "Rate" alone is a rate column, not an amount.
-TAX_COLUMN = re.compile(r"\b(C|S|I|UT)\s*GST\b|TAX\s*(AMT|AMOUNT)|GST\s*(AMT|AMOUNT)", re.I)
+TAX_COLUMN = re.compile(
+    r"\b(?:C|S|I|UT)\s*GST\b|\b(?:Central|State|Integrated)\s+Tax\b|"
+    r"\b(?:GST|Tax)\s*(?:Amt|Amount)\b", re.I)
+RATE = re.compile(r"%|\b(?:rt|rate|percent(?:age)?)\b", re.I)
+AMOUNT = re.compile(r"\b(?:amt|amount)\b", re.I)
+CENTRAL = r"\b(?:C\s*GST|Central\s+Tax)\b"
+STATE = r"\b(?:(?:S|UT)\s*GST|State\s+Tax)\b"
+INTEGRATED = r"\b(?:I\s*GST|Integrated\s+Tax)\b"
 
 
 def has_tax_column(headers):
-    return any(TAX_COLUMN.search(str(h)) and not re.search(r"%|\b(?:rate|percent(?:age)?)\b", str(h), re.I) for h in headers or [])
+    return any(TAX_COLUMN.search(h) and (AMOUNT.search(h) or not RATE.search(h))
+               for h in headers or [])
+
+
+def component_rates(headers):
+    rates = [h for h in headers if RATE.search(h)]
+    return all(any(re.search(pattern, h, re.I) for h in rates) for pattern in (CENTRAL, STATE))
+
+
+def igst_only(headers):
+    """True when the table prints an IGST amount column and no CGST or SGST column."""
+    return (any(re.search(INTEGRATED, h, re.I) and has_tax_column([h]) for h in headers)
+            and not any(re.search(f"{CENTRAL}|{STATE}", h, re.I) for h in headers))
+
 
 SLABS = {Decimal(x) for x in ("0", "0.1", "0.25", "1.5", "3", "5", "6", "12", "18", "28", "40")}
 CENT = Decimal("0.01")
+MAX_DEPTH = 100
+EMPTY = {"", "-", "null", "none"}
+
+
+# Ungrouped, Western thousands or Indian lakh grouping.
+NUMBER = re.compile(
+    r"(?:Rs\.?|INR|₹)?\s*(-?(?:[0-9]+|[0-9]{1,3}(?:,[0-9]{3})+|"
+    r"[0-9]{1,2}(?:,[0-9]{2})+,[0-9]{3})(?:\.[0-9]+)?)", re.I)
+
+
+def bounded_number(text):
+    # Reserve precision for rate multiplication and conversion to paise.
+    if sum(c.isdigit() for c in text) > 20 or "e" in text.lower():
+        raise ValueError("number too large or exponential notation unsupported")
+    return text
 
 
 def num(value):
     if value is None:
         return None
-    text = re.sub(r"[^\d.\-]", "", str(value).replace(",", ""))
-    if text in ("", ".", "-"):
+    text = str(value).strip()
+    negative = text.startswith("(") and text.endswith(")")
+    match = NUMBER.fullmatch(text[1:-1].strip() if negative else text)
+    if not match or (negative and match[1].startswith("-")):
         return None
-    try:
-        return Decimal(text)
-    except InvalidOperation:
-        return None
+    amount = Decimal(bounded_number(match[1].replace(",", "")))
+    return -amount if negative else amount
+
+
+def rate_num(value):
+    return num(str(value).strip().removesuffix("%")) if value is not None else None
 
 
 def money(value):
     return value.quantize(CENT, rounding=ROUND_HALF_UP)
 
 
-def verify(line):
+def verify(line, headers=()):
     issues = []
-    hsn = re.sub(r"\s", "", str(line.get("hsn_sac") or ""))
-    if not re.fullmatch(r"\d{4}|\d{6}|\d{8}", hsn):
+    hsn = str(line.get("hsn_sac") or "").strip()
+    if not re.fullmatch(r"[0-9]{4}(?:[0-9]{2}){0,2}", hsn):
         issues.append("HSN/SAC not 4, 6 or 8 digits")
-    taxable, rate = num(line.get("taxable_value")), num(line.get("gst_rate"))
-    cgst, sgst, igst = (num(line.get(k)) for k in ("cgst", "sgst", "igst"))
-    if not taxable or taxable <= 0:
-        issues.append("no taxable value")
-    if rate not in SLABS:
-        issues.append("GST rate not a valid slab")
+    taxable, rate = num(line.get("taxable_value")), rate_num(line.get("gst_rate"))
+    amounts = [line.get(k) for k in ("cgst", "sgst", "igst")]
+    cgst, sgst, igst = values = [num(v) for v in amounts]
+    if any(v is None and str(raw or "").strip().lower() not in EMPTY for raw, v in zip(amounts, values)):
+        issues.append("ambiguous tax amount")
+    if any(v is not None and v < 0 for v in values):
+        issues.append("negative tax amount")
+    if taxable is None or taxable <= 0:
+        issues.append("missing or invalid taxable value")
+    split = bool(cgst and sgst and not igst)
+    explicit = split and component_rates(headers)
+    if rate not in SLABS and not (explicit and rate is not None and rate * 2 in SLABS):
+        issues.append("GST rate not a valid slab or unsupported component rate")
     tax = None
     if not issues:
-        # The model sometimes files a tax figure under the wrong column or repeats the rate
-        # there, so accept any reading whose total equals taxable x rate: one full-rate
-        # figure (IGST) or two equal half-rate figures (CGST + SGST).
-        full, half = money(taxable * rate / 100), money(taxable * rate / 200)
-        present = [v for v in (cgst, sgst, igst) if v]
-        if rate == 0 and not present:
-            tax = Decimal(0)
-        elif cgst and sgst and not igst and cgst == sgst and abs(cgst - full) <= CENT:
-            tax = cgst + sgst  # GST% printed per component (CGST rate = SGST rate)
-        elif (full_hits := [v for v in present if abs(v - full) <= CENT]):
-            tax = full_hits[0]
-        elif len(half_hits := [v for v in present if abs(v - half) <= CENT]) >= 2:
-            tax = half_hits[0] + half_hits[1]
+        full = money(taxable * rate / 100)
+        half = money(taxable * rate / 200)
+        present = [v for v in values if v]
+        if rate == 0:
+            if present:
+                issues.append("tax printed on a zero-rated line")
+            else:
+                tax = Decimal(0)
+        elif split and cgst == sgst:
+            full_gap, half_gap = abs(cgst - full), abs(cgst - half)
+            if rate in SLABS and half_gap <= CENT and half_gap <= full_gap:
+                tax = cgst + sgst
+            elif full_gap > CENT:
+                issues.append("split tax does not match taxable value and rate")
+            elif explicit:
+                tax = cgst + sgst  # the printed rate applies to each component
+            else:
+                issues.append("two full amounts require explicit CGST and SGST component rates")
+        elif len(present) == 1 and abs(present[0] - full) <= CENT and (igst or igst_only(headers)):
+            # The model sometimes files the only IGST figure under CGST or SGST.
+            tax = present[0]
         else:
-            issues.append("no tax figure matches taxable x rate")
-    return {"hsn_sac": hsn, "tax_paise": int(tax * 100) if tax is not None else None,
+            issues.append("contradictory or missing tax components, or incorrect amount")
+    return {"hsn_sac": hsn, "tax_paise": int(money(tax) * 100) if tax is not None else None,
             "raw": line, "issues": issues}
 
 
@@ -97,18 +151,39 @@ def ask(server, image, max_tokens):
         return json.loads(resp.read())["choices"][0]["message"]["content"]
 
 
+def check_depth(value):
+    level, depth = [value], 0
+    while level := [v for v in level if isinstance(v, (dict, list))]:
+        depth += 1
+        if depth > MAX_DEPTH:
+            raise ValueError("invoice JSON is too deeply nested")
+        level = [child for v in level for child in (v.values() if isinstance(v, dict) else v)]
+
+
 def check_invoice(raw):
     """Turn the model's raw JSON into verified items. Uses no labels."""
     try:
-        parsed = json.loads(raw)
+        parsed = json.loads(raw, parse_int=lambda t: int(bounded_number(t)),
+                            parse_float=lambda t: float(bounded_number(t)))
+        check_depth(parsed)
         lines, headers = parsed.get("line_items") or [], parsed.get("table_headers") or []
+    except RecursionError as exc:
+        raise ValueError("invoice JSON is too deeply nested") from exc
     except (json.JSONDecodeError, AttributeError):
         parsed, lines, headers = {}, [], []
-    if not isinstance(lines, list) or not all(isinstance(line, dict) for line in lines):
+    if not isinstance(lines, list):
         return []
     if not isinstance(headers, list) or not all(isinstance(h, str) for h in headers):
         return []
-    items = [verify(line) for line in lines]
+    items = []
+    malformed = []
+    for index, line in enumerate(lines, 1):
+        if isinstance(line, dict):
+            items.append(verify(line, headers))
+        else:
+            reason = f"row {index} must be an object"
+            malformed.append(reason)
+            items.append({"hsn_sac": "", "tax_paise": None, "raw": line, "issues": [reason]})
 
     def withhold(reason):
         for item in items:
@@ -116,14 +191,20 @@ def check_invoice(raw):
                 item["tax_paise"] = None
                 item["issues"].append(reason)
 
+    if malformed:
+        withhold(malformed[0])
+        return items
+
     # A dropped, merged or shifted row would pair an HSN with another row's tax, so the
     # lines must add up to the printed total: the taxable total, or (the model often reads
     # this instead) the grand total = taxable + tax, within Rs 1 of round-off.
     total = num(parsed.get("total_taxable_value")) if isinstance(parsed, dict) else None
     taxable = [num(i["raw"].get("taxable_value")) or Decimal(0) for i in items]
-    rates = [num(i["raw"].get("gst_rate")) or Decimal(0) for i in items]
+    rates = [rate_num(i["raw"].get("gst_rate")) or Decimal(0) for i in items]
     line_sum = sum(taxable)
-    grand = sum(t * (1 + r / 100) for t, r in zip(taxable, rates))
+    # Verified amounts include both components when the rate is per component.
+    grand = line_sum + sum(Decimal(item["tax_paise"]) / 100 if item["tax_paise"] is not None
+                           else t * r / 100 for item, t, r in zip(items, taxable, rates))
     if total is None or not (abs(line_sum - total) <= CENT or abs(grand - total) <= 1):
         withhold("lines do not add up to the invoice total")
     if not has_tax_column(headers):
@@ -164,9 +245,13 @@ def main():
         start = time.time()
         raw = ask(args.server, image, args.max_tokens)
         seconds = round(time.time() - start, 1)
-        items = check_invoice(raw)
-        expected = [[item["hsn_sac"], int(sum(Decimal(str(item[k] or 0)) for k in
-                                              ("cgst_amount", "sgst_amount", "igst_amount")) * 100)]
+        try:
+            items = check_invoice(raw)
+        except ValueError as exc:  # one bad response must not lose the whole run
+            print(name, "rejected:", exc, flush=True)
+            items = []
+        expected = [[item["hsn_sac"], int(money(sum(Decimal(str(item[k] or 0)) for k in
+                                              ("cgst_amount", "sgst_amount", "igst_amount"))) * 100)]
                     for item in json.loads(meta["label"])["line_items"]]
         actual = [[item["hsn_sac"], item["tax_paise"]] for item in items]
         reports.append({"sample": name, "level": meta["level"], "image": str(image),
