@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+Fixed
+
+- A row with CGST and SGST is withheld when the headers print only IGST, and a row with IGST is withheld when they print only CGST or SGST (#3).
+
+Changed
+
+- One general tax message is now several specific ones. A wrong amount shows the expected and received figures and the difference when the tax type is clear (#4).
+
 ## 0.1.1
 
 Fixed

@@ -18,7 +18,8 @@ class CheckInvoiceTests(unittest.TestCase):
 
     def test_split(self):
         row = dict(DEMO["line_items"][0], igst=None, cgst=9, sgst=9)
-        self.assertEqual(self.check(line_items=[row], total_taxable_value=100)[0]["tax_paise"], 1800)
+        result = self.check(line_items=[row], total_taxable_value=100, table_headers=["CGST", "SGST"])
+        self.assertEqual(result[0]["tax_paise"], 1800)
 
     def test_invalid_hsn(self):
         row = dict(DEMO["line_items"][0], hsn_sac="123")
@@ -44,9 +45,13 @@ class CheckInvoiceTests(unittest.TestCase):
             self.assertIn("row 2", " ".join(row["issues"]))
 
     def test_headers(self):
-        for header in ["Central Tax", "State Tax", "Integrated Tax", "IGST Rate & Amount"]:
+        igst = DEMO["line_items"][0]
+        split = dict(igst, igst=None, cgst=9, sgst=9)
+        for header, row in [("Central Tax", split), ("State Tax", split),
+                            ("Integrated Tax", igst), ("IGST Rate & Amount", igst)]:
             with self.subTest(header=header):
-                self.assertEqual(self.check(table_headers=[header])[0]["tax_paise"], 1800)
+                result = self.check(table_headers=[header], line_items=[row], total_taxable_value=100)
+                self.assertEqual(result[0]["tax_paise"], 1800)
         self.assertIsNone(self.check(table_headers=["CGST Rt"])[0]["tax_paise"])
 
     def test_component_rates(self):
@@ -139,6 +144,47 @@ class CheckInvoiceTests(unittest.TestCase):
         for headers in [(), ["CGST", "SGST"], ["CGST", "SGST", "IGST"], ["IGST %"]]:
             with self.subTest(headers=headers):
                 self.assertIsNone(verify(row, headers)["tax_paise"])
+
+    def test_tax_type_must_match_headers(self):
+        igst = dict(DEMO["line_items"][0], gst_rate=6, igst=6)
+        split = dict(igst, igst=None, cgst=3, sgst=3)
+        cases = [
+            (split, ["GST %", "IGST"], "headers print only IGST"),
+            (split, ["Integrated Tax Amount"], "headers print only IGST"),
+            (igst, ["GST %", "CGST", "SGST"], "headers print only CGST or SGST"),
+            (igst, ["Central Tax", "State Tax"], "headers print only CGST or SGST"),
+        ]
+        for row, headers, reason in cases:
+            with self.subTest(headers=headers, row=row):
+                result = self.check(line_items=[row], total_taxable_value=100, table_headers=headers)[0]
+                self.assertIsNone(result["tax_paise"])
+                self.assertIn(reason, " ".join(result["issues"]))
+        # Headers that name both types, or neither, do not contradict either row.
+        for row in [igst, split]:
+            for headers in [["CGST", "SGST", "IGST"], ["CGST/SGST/IGST"], ["GST Amount"]]:
+                with self.subTest(headers=headers, row=row):
+                    result = self.check(line_items=[row], total_taxable_value=100, table_headers=headers)
+                    self.assertEqual(result[0]["tax_paise"], 600)
+
+    def test_mismatch_messages(self):
+        base = dict(DEMO["line_items"][0], cgst=None, sgst=None, igst=None)
+        rates = ["CGST %", "SGST %", "CGST", "SGST"]
+        cases = [
+            (dict(igst=17), ["IGST"], "IGST amount mismatch: expected 18.00, received 17.00, difference 1.00"),
+            (dict(cgst=17), ["IGST"], "IGST amount mismatch: expected 18.00, received 17.00, difference 1.00"),
+            (dict(cgst=8, sgst=8), ["CGST", "SGST"],
+             "CGST and SGST component amount mismatch: expected 9.00, received 8.00, difference 1.00"),
+            (dict(cgst=8, sgst=8), rates, "CGST and SGST amounts do not match taxable value and rate"),
+            (dict(cgst=9, sgst=8), ["CGST", "SGST"], "CGST and SGST amounts differ: 9.00 and 8.00"),
+            (dict(cgst=9, igst=9), ["CGST", "SGST", "IGST"], "IGST appears together with CGST or SGST"),
+            (dict(cgst=9), ["CGST", "SGST"], "only one of CGST and SGST is present"),
+            (dict(), ["IGST"], "no tax amount on a taxed line"),
+        ]
+        for changes, headers, message in cases:
+            with self.subTest(changes=changes, headers=headers):
+                result = verify(dict(base, **changes), headers)
+                self.assertIsNone(result["tax_paise"])
+                self.assertEqual(result["issues"], [message])
 
     def test_empty_cell_markers(self):
         for empty in ["null", "-", " "]:
