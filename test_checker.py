@@ -5,7 +5,7 @@ import tempfile
 from decimal import Decimal
 from pathlib import Path
 import unittest
-from vlm_extract import check_invoice, money, num, verify
+from vlm_extract import MAX_DEPTH, check_invoice, money, num, verify
 from gst_check import DEMO
 
 
@@ -97,6 +97,14 @@ class CheckInvoiceTests(unittest.TestCase):
                 self.assertEqual(proc.returncode, 2)
                 self.assertIn(message, proc.stderr)
                 self.assertNotIn("Traceback", proc.stderr)
+
+    def test_nesting_limit_is_fixed(self):
+        # Python's own recursion limit differs by version and platform.
+        def nested(depth):
+            return json.loads("[" * depth + "]" * depth)
+        self.assertEqual(self.check(notes=nested(MAX_DEPTH - 1))[0]["tax_paise"], 1800)
+        with self.assertRaisesRegex(ValueError, "nested"):
+            self.check(notes=nested(MAX_DEPTH))
 
     def test_rounding(self):
         self.assertEqual(money(Decimal("1.005")), Decimal("1.01"))

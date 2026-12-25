@@ -53,6 +53,7 @@ def igst_only(headers):
 
 SLABS = {Decimal(x) for x in ("0", "0.1", "0.25", "1.5", "3", "5", "6", "12", "18", "28", "40")}
 CENT = Decimal("0.01")
+MAX_DEPTH = 100
 EMPTY = {"", "-", "null", "none"}
 
 
@@ -150,11 +151,21 @@ def ask(server, image, max_tokens):
         return json.loads(resp.read())["choices"][0]["message"]["content"]
 
 
+def check_depth(value):
+    level, depth = [value], 0
+    while level := [v for v in level if isinstance(v, (dict, list))]:
+        depth += 1
+        if depth > MAX_DEPTH:
+            raise ValueError("invoice JSON is too deeply nested")
+        level = [child for v in level for child in (v.values() if isinstance(v, dict) else v)]
+
+
 def check_invoice(raw):
     """Turn the model's raw JSON into verified items. Uses no labels."""
     try:
         parsed = json.loads(raw, parse_int=lambda t: int(bounded_number(t)),
                             parse_float=lambda t: float(bounded_number(t)))
+        check_depth(parsed)
         lines, headers = parsed.get("line_items") or [], parsed.get("table_headers") or []
     except RecursionError as exc:
         raise ValueError("invoice JSON is too deeply nested") from exc
