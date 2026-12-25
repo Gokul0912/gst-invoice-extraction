@@ -29,7 +29,7 @@ TAX_COLUMN = re.compile(r"\b(C|S|I|UT)\s*GST\b|TAX\s*(AMT|AMOUNT)|GST\s*(AMT|AMO
 
 
 def has_tax_column(headers):
-    return any(TAX_COLUMN.search(str(h)) and "%" not in str(h) for h in headers or [])
+    return any(TAX_COLUMN.search(str(h)) and not re.search(r"%|\b(?:rate|percent(?:age)?)\b", str(h), re.I) for h in headers or [])
 
 SLABS = {Decimal(x) for x in ("0", "0.1", "0.25", "1.5", "3", "5", "6", "12", "18", "28", "40")}
 CENT = Decimal("0.01")
@@ -104,7 +104,11 @@ def check_invoice(raw):
         lines, headers = parsed.get("line_items") or [], parsed.get("table_headers") or []
     except (json.JSONDecodeError, AttributeError):
         parsed, lines, headers = {}, [], []
-    items = [verify(line) for line in lines if isinstance(line, dict)]
+    if not isinstance(lines, list) or not all(isinstance(line, dict) for line in lines):
+        return []
+    if not isinstance(headers, list) or not all(isinstance(h, str) for h in headers):
+        return []
+    items = [verify(line) for line in lines]
 
     def withhold(reason):
         for item in items:
