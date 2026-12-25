@@ -51,6 +51,12 @@ def igst_only(headers):
             and not any(re.search(f"{CENTRAL}|{STATE}", h, re.I) for h in headers))
 
 
+def split_only(headers):
+    """True when the table prints a CGST or SGST amount column and no IGST column."""
+    return (any(re.search(f"{CENTRAL}|{STATE}", h, re.I) and has_tax_column([h]) for h in headers)
+            and not any(re.search(INTEGRATED, h, re.I) for h in headers))
+
+
 SLABS = {Decimal(x) for x in ("0", "0.1", "0.25", "1.5", "3", "5", "6", "12", "18", "28", "40")}
 CENT = Decimal("0.01")
 MAX_DEPTH = 100
@@ -90,6 +96,12 @@ def money(value):
     return value.quantize(CENT, rounding=ROUND_HALF_UP)
 
 
+def mismatch(name, expected, received):
+    expected, received = money(expected), money(received)
+    return (f"{name} amount mismatch: expected {expected}, received {received}, "
+            f"difference {abs(expected - received)}")
+
+
 def verify(line, headers=()):
     issues = []
     hsn = str(line.get("hsn_sac") or "").strip()
@@ -118,12 +130,19 @@ def verify(line, headers=()):
                 issues.append("tax printed on a zero-rated line")
             else:
                 tax = Decimal(0)
+        elif split and igst_only(headers):
+            issues.append("row has CGST and SGST but the headers print only IGST")
+        elif igst and split_only(headers):
+            issues.append("row has IGST but the headers print only CGST or SGST")
         elif split and cgst == sgst:
             full_gap, half_gap = abs(cgst - full), abs(cgst - half)
             if rate in SLABS and half_gap <= CENT and half_gap <= full_gap:
                 tax = cgst + sgst
             elif full_gap > CENT:
-                issues.append("split tax does not match taxable value and rate")
+                if explicit:  # the printed rate could be the total or the component rate
+                    issues.append("CGST and SGST amounts do not match taxable value and rate")
+                else:
+                    issues.append(mismatch("CGST and SGST component", half, cgst))
             elif explicit:
                 tax = cgst + sgst  # the printed rate applies to each component
             else:
@@ -131,8 +150,16 @@ def verify(line, headers=()):
         elif len(present) == 1 and abs(present[0] - full) <= CENT and (igst or igst_only(headers)):
             # The model sometimes files the only IGST figure under CGST or SGST.
             tax = present[0]
+        elif not present:
+            issues.append("no tax amount on a taxed line")
+        elif split:
+            issues.append(f"CGST and SGST amounts differ: {money(cgst)} and {money(sgst)}")
+        elif len(present) > 1:
+            issues.append("IGST appears together with CGST or SGST")
+        elif igst or igst_only(headers):
+            issues.append(mismatch("IGST", full, present[0]))
         else:
-            issues.append("contradictory or missing tax components, or incorrect amount")
+            issues.append("only one of CGST and SGST is present")
     return {"hsn_sac": hsn, "tax_paise": int(money(tax) * 100) if tax is not None else None,
             "raw": line, "issues": issues}
 

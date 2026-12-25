@@ -23,7 +23,7 @@ python -m unittest -v
 python replay.py
 ```
 
-The demo accepts 1,800 paise on the first row. The second row reports 35 instead of 36, so the checker returns `null` for its tax and explains why in `issues`.
+The demo accepts 1,800 paise on the first row. The second row reports 35 instead of 36, so the checker returns `null` for its tax and shows the expected amount, received amount and difference in `issues`.
 
 For your own extracted data, save this synthetic example as `invoice.json` and run `gst-check --input invoice.json`.
 

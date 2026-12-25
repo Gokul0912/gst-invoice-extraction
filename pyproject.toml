@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "gst-invoice-extraction"
-version = "0.1.1"
+version = "0.1.2"
 authors = [{name = "Gokul K"}]
 classifiers = [
     "Programming Language :: Python :: 3 :: Only",
