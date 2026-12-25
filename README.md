@@ -8,11 +8,17 @@ All test invoices are synthetic, mostly from [InvoiceLM by Divya52](https://hugg
 
 ## Try the offline checker
 
-With Python 3.10+ in a virtual environment, run these commands from the repository root.
+With Python 3.10+ in a virtual environment, install it from [PyPI](https://pypi.org/project/gst-invoice-extraction/).
+
+```sh
+python -m pip install gst-invoice-extraction
+gst-check --demo
+```
+
+To run the tests and the replay, clone this repository and run these commands from its root.
 
 ```sh
 python -m pip install .
-gst-check --demo
 python -m unittest -v
 python replay.py
 ```
